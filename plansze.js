@@ -51,6 +51,50 @@ mole!`,
   },
 
 
+I: {
+    nazwa: "I i",
+    obraz: "i.png",
+    opis: "Mama i Ala przy krosnach",
+    tekst: `Mama Ali tka kilim.
+Ma 2 motki i 3   . 
+  2 i 3 to 5
+A to Ala.
+A tam?
+Tam makatka Ali`,
+    czytanka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/I_startowa_BOOK.mp3", 
+    piosenka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/I_startowa_PIOS.mp3", 
 
+    // Motylki położone na ilustracji w procentach od lewej i góry.
+    motylki: [
+      // { x: 80, y: 30, do: "L1", opis: "Zobacz lamę" },
+    ],
+
+    // Ćwiczeń można dopisywać dowolnie dużo.
+    cwiczenia: [
+      // { nazwa: "Znajdź lotkę", do: "L1" },
+    ]
+  },
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
   
 };
