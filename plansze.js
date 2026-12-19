@@ -6,6 +6,7 @@ const plansze = {
 O: {
     nazwa: "O o",
     obraz: "o.png",
+    uklad: "obrazkowy",
     opis: "olbrzym",
     tekst: `O!
      [książka]   o   [świat],
@@ -20,6 +21,48 @@ O: {
      [rozmowa]   o   [chmury].`,
     czytanka: "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/O1_BOOK.mp3", 
     piosenka: "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/O1_PIOS.mp3", 
+
+    // Motylki położone na ilustracji w procentach od lewej i góry.
+    motylki: [
+     { x: 80, y: 30, do: "O1", opis: "zero" },
+    ],
+
+    // Ćwiczeń można dopisywać dowolnie dużo.
+    cwiczenia: [
+      // { nazwa: "Znajdź lotkę", do: "L1" },
+    ]
+  },
+
+O1: {
+    nazwa: "O1",
+    obraz: "o1.png",
+    opis: "zero",
+    tekst: `O - to litera
+    podobna do zera!.`,
+    czytanka: "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/O%20to%20litera%20podobna%20do%20zera.mp3", 
+    piosenka: "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/_o_%20to%20litera%20(1).mp3", 
+
+    // Motylki położone na ilustracji w procentach od lewej i góry.
+    motylki: [
+     { x: 80, y: 30, do: "O1", opis: "zero" },
+    ],
+
+    // Ćwiczeń można dopisywać dowolnie dużo.
+    cwiczenia: [
+      // { nazwa: "Znajdź lotkę", do: "L1" },
+    ]
+  },
+
+O2: {
+    nazwa: "O2",
+    obraz: "o2.png",
+    opis: "zero",
+    tekst: `Osa lubi lody,
+    Osa lubi sok.
+    Kto dał osom wody?
+    Wody dał im smok.`,
+    czytanka: "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/osaLubiLodyPiosenka.mp3", 
+    piosenka: "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/osa_lubi_lody.mp3", 
 
     // Motylki położone na ilustracji w procentach od lewej i góry.
     motylki: [
