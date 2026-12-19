@@ -1,5 +1,5 @@
 // Tutaj mieszkają dane wszystkich literek i ich podplansz.
-const kolejnosc = ["K", "L", "I"];
+const kolejnosc = ["O","T","A","M","K","L","I","E","D"];
 
 const plansze = {
   L: {
@@ -26,5 +26,31 @@ O! Ta lama ma kakao!`,
     ]
   }
 
-  // Tu później można dopisać K, I, L1 itd.
+  
+L: {
+    nazwa: "I i",
+    obraz: "i.png",
+    opis: "",
+    tekst: `To toaletka Eli i Oli.
+O! Ile tam etoli!
+A to ❤️ etole?
+Ela, Ola i...
+mole!`,
+    czytanka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/start_I_BOOK.mp3", 
+    piosenka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/start_I_PIOS.mp3", 
+
+    // Motylki położone na ilustracji w procentach od lewej i góry.
+    motylki: [
+      // { x: 80, y: 30, do: "L1", opis: "Zobacz lamę" },
+    ],
+
+    // Ćwiczeń można dopisywać dowolnie dużo.
+    cwiczenia: [
+      // { nazwa: "Znajdź lotkę", do: "L1" },
+    ]
+  }
+
+
+
+  
 };
