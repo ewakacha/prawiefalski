@@ -9,6 +9,7 @@ const strony = {
   // A: "litery/a.html",
   // E: "litery/e.html",
   // sz: "litery/sz.html",
+  L: "litera.html?litera=L",
 };
 
 const proba = document.getElementById("proba");
