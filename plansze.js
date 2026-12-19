@@ -479,7 +479,7 @@ Tam makatka Ali.`,
     czytanka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/I_startowa_BOOK.mp3", 
     piosenka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/I_startowa_PIOS.mp3", 
 
-    // Motylki położone na ilustracji w procentach od lewej i góry.
+    // Motylki położone na ilustracji w procentach od lewej 
     motylki: [
      { x: 80, y: 30, do: "I1", opis: "wyliczanka" },
     ],
