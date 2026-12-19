@@ -56,7 +56,7 @@ I: {
     obraz: "i.png",
     opis: "Mama i Ala przy krosnach",
     tekst: `Mama Ali tka kilim.
-Ma 2 motki i 3   . 
+Ma 2 motki [niebieski] i 3 [czerwony]. 
   2 i 3 to 5
 A to Ala.
 A tam?
