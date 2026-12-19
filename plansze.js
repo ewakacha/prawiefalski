@@ -41,7 +41,7 @@ o1: {
     tekst: `O - to litera
     podobna do zera!.`,
     czytanka: "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/O%20to%20litera%20podobna%20do%20zera.mp3", 
-    piosenka: "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/_o_%20to%20litera%20(1).mp3", 
+    piosenka: "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/_o_%20to%20litera%20(2).mp3", 
 
     // Motylki położone na ilustracji w procentach od lewej i góry.
     motylki: [
