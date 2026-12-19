@@ -30,6 +30,14 @@ const obrazkiCzytanki = {
   "ślimak": "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/slimak.png",
   "rak": "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/rak.png",
   "pająk": "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/pajak.png",
+  "trawa": "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/mobilne/trawa.png",
+  "krety": "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/mobilne/krety.png",
+  "nuty": "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/mobilne/nuty.png",
+  "flety": "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/mobilne/flety.png",
+  "teleskop": "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/mobilne/teleskop.png",
+  "planety": "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/mobilne/planety.png",
+  "skarbonka": "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/mobilne/skarbonka.png",
+  "monety": "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/mobilne/monety.png",
 };
 
 // Znaczniki w nawiasach kwadratowych zamieniają się na plamki lub obrazki.
