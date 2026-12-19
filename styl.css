@@ -101,3 +101,51 @@ dialog {
 dialog::backdrop { background: #29351c88; }
 dialog h2 { font-size: 56px; margin: 0; }
 .powrot { padding: 12px 18px; }
+/* Strona startowa na telefonie */
+@media (orientation: portrait) {
+  main {
+    height: 100dvh;
+    padding-bottom: 0;
+    display: grid;
+    grid-template-rows: minmax(0, 1fr) auto;
+  }
+
+  .okladka {
+    min-height: 0;
+    height: 100%;
+    aspect-ratio: 3 / 4;
+    max-width: 100%;
+    justify-self: center;
+  }
+
+  .okladka img {
+    height: 100%;
+    object-fit: contain;
+  }
+
+  .motto {
+    font-size: 3.2vw;
+    max-width: 300px;
+    margin: 8px auto 0;
+  }
+
+  .spis {
+    padding: 6px 8px;
+  }
+
+  .kafelki {
+    grid-template-columns: repeat(8, 1fr);
+    gap: 5px;
+  }
+
+  .dwuznaki {
+    grid-template-columns: repeat(7, 1fr);
+    margin-top: 6px;
+  }
+
+  .kafelek {
+    min-height: 0;
+    height: 5dvh;
+    font-size: 18px;
+  }
+}
