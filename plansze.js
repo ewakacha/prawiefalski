@@ -27,9 +27,9 @@ O! Ta lama ma kakao!`,
   },
 
   
-I: {
-    nazwa: "I i",
-    obraz: "i.png",
+E: {
+    nazwa: "E e",
+    obraz: "e.png",
     opis: "Ola i Ela mierzą etole",
     tekst: `To toaletka Eli i Oli.
 O! Ile tam etoli!
