@@ -125,7 +125,7 @@ Usłyszały, że skowronek
 nuci refren wiosny. 
 Zobaczyły, że za oknem 
 maj radosny.`,
-    czytanka: "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/tulipany na tapecie.mp3.mp3", 
+    czytanka: "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/tulipany na tapecie.mp3", 
     piosenka: "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/tulipanyNaTapeciePiosenka.mp3", 
 
     // Motylki położone na ilustracji w procentach od lewej i góry.
