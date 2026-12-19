@@ -2,6 +2,59 @@
 const kolejnosc = ["O","T","A","M","K","L","I","E","D"];
 
 const plansze = {
+
+
+
+M: {
+    nazwa: "M m",
+    obraz: "m.png",
+    opis: "mama, tata, tama, mata",
+    tekst: `To mama.
+To tata.
+Tam tama.
+Tam mata.`,
+    czytanka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/toMamaToTataCZYTANE.mp3", 
+    piosenka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/toMamaToTataPiosenka.mp3", 
+
+    // Motylki położone na ilustracji w procentach od lewej i góry.
+    motylki: [
+      // { x: 80, y: 30, do: "L1", opis: "Zobacz lamę" },
+    ],
+
+    // Ćwiczeń można dopisywać dowolnie dużo.
+    cwiczenia: [
+      // { nazwa: "Znajdź lotkę", do: "L1" },
+    ]
+  },
+
+
+K: {
+    nazwa: "K k",
+    obraz: "k.png",
+    opis: "oczy",
+    tekst: `To oko [ślimak].
+    O tak!
+    A to oko [rak].
+    Tak, tak!
+    To oko [pająk].
+    O tak!
+    A to oko Tomka?
+    Tak! Tak!`,
+    czytanka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/K_czytanka_oko.mp3", 
+    piosenka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/K_piosenka_oko1.mp3", 
+
+    // Motylki położone na ilustracji w procentach od lewej i góry.
+    motylki: [
+      // { x: 80, y: 30, do: "L1", opis: "Zobacz lamę" },
+    ],
+
+    // Ćwiczeń można dopisywać dowolnie dużo.
+    cwiczenia: [
+      // { nazwa: "Znajdź lotkę", do: "L1" },
+    ]
+  },
+
+  
   L: {
     nazwa: "L l",
     obraz: "l.png",
