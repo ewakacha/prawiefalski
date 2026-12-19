@@ -105,3 +105,12 @@ main { overflow-y: auto; min-height: 0; }
   border-radius: 41% 52% 46% 37% / 59% 44% 48% 41%;
   transform: rotate(7deg);
 }
+
+/* Małe obrazki wplecione w czytankę, proporcjonalne do tekstu. */
+.obrazek-w-tekscie {
+  height: 1.35em;
+  width: auto;
+  max-width: 2.2em;
+  object-fit: contain;
+  vertical-align: -.23em;
+}
