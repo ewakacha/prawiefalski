@@ -8,7 +8,7 @@ const dwuznaki = "sz cz rz ch dz dź dż".split(" ");
 const strony = {
   // A: "litery/a.html",
   // E: "litery/e.html",
-  // sz: "litery/sz.html",
+  E: "litera.html?litera=E",
   L: "litera.html?litera=L",
 };
 
