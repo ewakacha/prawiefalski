@@ -12,8 +12,8 @@ A to kto?
 To Lotka.
 Lotka to lama Tomka.
 O! Ta lama ma kakao!`,
-    czytanka: "", // Wklej tutaj adres MP3 czytanego tekstu.
-    piosenka: "", // Wklej tutaj adres MP3 piosenki.
+    czytanka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/start_L_CZYT.mp3", 
+    piosenka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/start_L_PIOS.mp3", 
 
     // Motylki położone na ilustracji w procentach od lewej i góry.
     motylki: [
