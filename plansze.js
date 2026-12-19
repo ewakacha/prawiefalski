@@ -48,7 +48,7 @@ mole!`,
     cwiczenia: [
       // { nazwa: "Znajdź lotkę", do: "L1" },
     ]
-  }
+  },
 
 
 
