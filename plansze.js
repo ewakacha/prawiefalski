@@ -25,7 +25,7 @@ O: {
     // Motylki położone na ilustracji w procentach od lewej i góry.
     motylki: [
      { x: 80, y: 30, do: "o1", opis: "zero" },
-     { x: 40, y: 70, do: "o2", opis: "osa lubi lody" },
+     { x: 55, y: 58, do: "o2", opis: "osa lubi lody" },
     ],
 
     // Ćwiczeń można dopisywać dowolnie dużo.
