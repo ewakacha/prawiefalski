@@ -24,8 +24,8 @@ O: {
 
     // Motylki położone na ilustracji w procentach od lewej i góry.
     motylki: [
-     { x: 80, y: 30, do: "o1", opis: "zero" },
-     { x: 55, y: 58, do: "o2", opis: "osa lubi lody" },
+     { x: 80, y: 30, do: "O1", opis: "zero" },
+     { x: 55, y: 58, do: "O2", opis: "osa lubi lody" },
     ],
 
     // Ćwiczeń można dopisywać dowolnie dużo.
@@ -34,7 +34,7 @@ O: {
     ]
   },
 
-o1: {
+O1: {
     nazwa: "zero",
     obraz: "o1.png",
     opis: "zero",
@@ -54,7 +54,7 @@ o1: {
     ]
   },
 
-o2: {
+O2: {
     nazwa: "osy",
     obraz: "o2.png",
     opis: "zero",
@@ -89,7 +89,7 @@ To [skarbonka], to [monety].`,
 
     // Motylki położone na ilustracji w procentach od lewej i góry.
     motylki: [
-     { x: 80, y: 30, do: "t1", opis: "tulipany" },
+     { x: 80, y: 30, do: "T1", opis: "tulipany" },
     ],
 
     // Ćwiczeń można dopisywać dowolnie dużo.
@@ -98,7 +98,7 @@ To [skarbonka], to [monety].`,
     ]
   },
 
-t1: {
+T1: {
     nazwa: "tulipany",
     obraz: "t1.png",
     opis: "tulipany",
