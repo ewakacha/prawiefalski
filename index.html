@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f3e7">
+  <title>prawieFalski – elementarzyk dla Ignasia</title>
+  <link rel="stylesheet" href="styl.css">
+  <script src="silnik.js" defer></script>
+</head>
+<body>
+  <main>
+    <!-- Okładka: ilustracja i napisy to osobne elementy. -->
+    <header class="okladka">
+      <img src="start.png" alt="Współczesne dzieci spoglądają na dzieci z dawnych lat i ich psa.">
+      <div class="napisy">
+        <h1>prawieFalski</h1>
+        <p class="dedykacja">elementarzyk dla Ignasia</p>
+        <p class="motto">Dzieci nie potrzebują wskazówek,<br> potrzebują powodów, żeby spróbować.</p>
+      </div>
+    </header>
+
+    <nav aria-label="Literki i dwuznaki" class="spis">
+      <div id="literki" class="kafelki"></div>
+      <div id="dwuznaki" class="kafelki dwuznaki"></div>
+    </nav>
+
+    <!-- Gdy będziemy znać adres Bloggera, odkomentujemy i poprawimy link:
+    <a class="komputer" href="ADRES_BLOGGERA">Wersja na komputer</a>
+    -->
+  </main>
+
+  <!-- Okienko próbne dla literki, która nie ma jeszcze planszy. -->
+  <dialog id="proba">
+    <h2 id="wybrana-litera"></h2>
+    <p>Ta plansza jeszcze powstaje.</p>
+    <form method="dialog">
+      <button class="powrot">Wróć do literek</button>
+    </form>
+  </dialog>
+</body>
+</html>

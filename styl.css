@@ -1,0 +1,103 @@
+/* Kolory całego elementarzyka */
+:root {
+  --papier: #f7f3e7;
+  --oliwka: #526638;
+  --kafelek: #e5e9d1;
+  --ramka: #a7b48b;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--papier);
+  color: var(--oliwka);
+  font-family: Arial, sans-serif;
+}
+main {
+  width: 100%;
+  max-width: 520px;
+  margin: 0 auto;
+  padding-bottom: 20px;
+}
+
+/* Okładka: obrazek zawsze mieści się w szerokości ekranu */
+.okladka {
+  position: relative;
+}
+.okladka img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.napisy {
+  position: absolute;
+  top: 4%;
+  left: 4%;
+  width: 92%;
+  text-align: center;
+}
+h1 {
+  margin: 0;
+  font-size: clamp(32px, 9.2vw, 48px);
+  letter-spacing: -0.035em;
+}
+.dedykacja {
+  margin: 4px 0 0;
+  font-size: clamp(14px, 4vw, 20px);
+}
+.motto {
+  margin: 12px 0 0;
+  line-height: 1.4;
+  font-family: Georgia, serif;
+  font-size: clamp(12px, 3.6vw, 18px);
+  font-style: italic;
+}
+
+/* Kafelki: osobny układ, bez współrzędnych x i y */
+.spis { padding: 14px 12px 4px; }
+.kafelki {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(44px, 1fr));
+  gap: 7px;
+}
+.dwuznaki { margin-top: 12px; }
+.kafelek, .powrot {
+  font: inherit;
+  color: var(--oliwka);
+  background: var(--kafelek);
+  border: 1px solid var(--ramka);
+  border-radius: 9px;
+  font-weight: bold;
+  cursor: pointer;
+}
+.kafelek {
+  min-height: 46px;
+  padding: 4px 0;
+  font-size: 23px;
+}
+.kafelek.gotowa {
+  background: #d3e2aa;
+  border-color: #708851;
+}
+.kafelek:active, .powrot:active { background: #cbd9af; }
+.kafelek:focus-visible, .powrot:focus-visible, a:focus-visible {
+  outline: 3px solid #526638;
+  outline-offset: 3px;
+}
+.komputer {
+  display: block;
+  text-align: center;
+  margin: 20px 0 0;
+  color: var(--oliwka);
+}
+dialog {
+  width: min(85%, 330px);
+  padding: 24px;
+  text-align: center;
+  border: 1px solid var(--ramka);
+  border-radius: 16px;
+  color: var(--oliwka);
+  background: var(--papier);
+}
+dialog::backdrop { background: #29351c88; }
+dialog h2 { font-size: 56px; margin: 0; }
+.powrot { padding: 12px 18px; }
