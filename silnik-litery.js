@@ -25,18 +25,31 @@ function panel(guzik, zawartosc, otwarty, zamkniety) {
   };
 }
 
-// W czytance [czerwony] i [niebieski] zamieniają się w plamki farby.
+// Słownik obrazków: można tu dopisywać kolejne znaczniki i ich adresy.
+const obrazkiCzytanki = {
+  "ślimak": "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/slimak.png",
+  "rak": "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/rak.png",
+  "pająk": "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/pajak.png",
+};
+
+// Znaczniki w nawiasach kwadratowych zamieniają się na plamki lub obrazki.
 function pokazCzytanke(miejsce, tekst) {
   miejsce.textContent = "";
-  const czesci = String(tekst || "").split(/(\[czerwony\]|\[niebieski\])/g);
+  const czesci = String(tekst || "").split(/(\[[^\]\n]+\])/g);
   for (const czesc of czesci) {
+    const nazwa = czesc.slice(1, -1);
     if (czesc === "[czerwony]" || czesc === "[niebieski]") {
-      const kolor = czesc.slice(1, -1);
       const plamka = document.createElement("span");
-      plamka.className = "plamka " + kolor;
+      plamka.className = "plamka " + nazwa;
       plamka.setAttribute("role", "img");
-      plamka.setAttribute("aria-label", kolor);
+      plamka.setAttribute("aria-label", nazwa);
       miejsce.append(plamka);
+    } else if (czesc === "[" + nazwa + "]" && Object.prototype.hasOwnProperty.call(obrazkiCzytanki, nazwa)) {
+      const obrazek = document.createElement("img");
+      obrazek.className = "obrazek-w-tekscie";
+      obrazek.src = obrazkiCzytanki[nazwa];
+      obrazek.alt = nazwa;
+      miejsce.append(obrazek);
     } else {
       miejsce.append(document.createTextNode(czesc));
     }
