@@ -24,7 +24,7 @@ O! Ta lama ma kakao!`,
     cwiczenia: [
       // { nazwa: "Znajdź lotkę", do: "L1" },
     ]
-  }
+  },
 
   
 I: {
