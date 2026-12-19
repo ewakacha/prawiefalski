@@ -6,10 +6,10 @@ T: {
     nazwa: "T t",
     obraz: "t.png",
     opis: "trawa krety",
-    tekst: `To trawa, to krety.
-To nuty, to flety.
-To teleskop, to planety.
-Tam skarbonka, to monety.`,
+    tekst: `To [trawa], to [krety].
+To [nuty], to [flety].
+To [teleskop], to [planety].
+To [skarbonka], to [monety].`,
     czytanka: "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/toTrawaOK_BOOK.mp3", 
     piosenka: "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/toTrawaOK_PIOS.mp3", 
 
