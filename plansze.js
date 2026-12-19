@@ -89,6 +89,47 @@ To [skarbonka], to [monety].`,
 
     // Motylki położone na ilustracji w procentach od lewej i góry.
     motylki: [
+     { x: 80, y: 30, do: "t1", opis: "tulipany" },
+    ],
+
+    // Ćwiczeń można dopisywać dowolnie dużo.
+    cwiczenia: [
+      // { nazwa: "Znajdź lotkę", do: "L1" },
+    ]
+  },
+
+t1: {
+    nazwa: "tulipany",
+    obraz: "t1.png",
+    opis: "tulipany",
+    tekst: `Tulipany na tapecie 
+    grały sobie w Ecie - Pecie. 
+    Grały w piątek i we wtorek,
+    przegapiły podwieczorek. 
+    Grały w czwartek i we środę,
+    zapomniały wypić wodę.
+    
+Nie słyszały, że skowronek 
+nuci refren wiosny. 
+Nie widziały, że za oknem 
+maj radosny.
+
+Tulipany na tapecie 
+grały sobie w Ecie - Pecie. 
+Rozbolały je łodygi, 
+więc zaczęły grać na migi. 
+Lecz gdy im zdrętwiały liście, 
+to przestały, oczywiście.
+
+Usłyszały, że skowronek 
+nuci refren wiosny. 
+Zobaczyły, że za oknem 
+maj radosny.`,
+    czytanka: "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/tulipany na tapecie.mp3.mp3", 
+    piosenka: "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/tulipanyNaTapeciePiosenka.mp3", 
+
+    // Motylki położone na ilustracji w procentach od lewej i góry.
+    motylki: [
       // { x: 80, y: 30, do: "L1", opis: "Zobacz lamę" },
     ],
 
@@ -98,6 +139,7 @@ To [skarbonka], to [monety].`,
     ]
   },
 
+    
 
 A: {
     nazwa: "A a",
