@@ -10,7 +10,7 @@ T: {
 To [nuty], to [flety].
 To [teleskop], to [planety].
 To [skarbonka], to [monety].`,
-    czytanka: "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/toTrawaOK_BOOK.mp3", 
+    czytanka: "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/to_trawa_to_krety_CZYT.mp3", 
     piosenka: "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/toTrawaOK_PIOS.mp3", 
 
     // Motylki położone na ilustracji w procentach od lewej i góry.
@@ -32,11 +32,13 @@ A: {
     tekst: `[koń] to tata [źrebak].
 [pies] to tata [szczeniak].
 [kogut] to tata [pisklę].
-A to?
+A to? 
+[kot] [kociątko]
 [kaczor] to tata [kaczątko].
 [baran] to tata [jagnię].
 [byk] to tata [cielątko].
 A to?
+[prosiak] [prosiątko]
 `,
     czytanka: "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/Konik%20to%20tata.mp3", 
     piosenka: "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/Konik%20to%20tata%20%C5%BArebaczka..mp3", 
