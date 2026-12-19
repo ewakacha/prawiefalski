@@ -7,6 +7,8 @@ const dwuznaki = "sz cz rz ch dz dź dż".split(" ");
 // Na razie wszystkie literki otwierają okienko próbne.
 const strony = {
   // A: "litery/a.html",
+  M: "litera.html?litera=I",
+  K: "litera.html?litera=I",
   I: "litera.html?litera=I",
   E: "litera.html?litera=E",
   L: "litera.html?litera=L",
