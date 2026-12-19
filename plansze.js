@@ -191,7 +191,7 @@ Tu alejka, tam ulica,
 na ulicy czarownica.
 Czarownica z wielkim workiem
 po miasteczku gna motorkiem,
-by w cukierni 'Pod Faworkiem'
+by w cukierni "Pod Faworkiem"
 kupić tort z magicznym wzorkiem.
 
 Tutaj deptak, tam ryneczek,
@@ -214,6 +214,33 @@ Z tortów sypią się talary.
   },
     
 
+M1: {
+    nazwa: "M1",
+    obraz: "m1.png",
+    opis: "motyle",
+    tekst: `Dwa motyle na rabatce, 
+    dwa na starym klonie. 
+    Jeden lata nad kominem, 
+    Ojej! Jeden tonie!
+    
+Uratuje go gawronek, 
+bo gawronek ma ogonek! 
+Da ogonek motylkowi 
+i tak z wody go wyłowi!`,
+    czytanka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/dwa%20motyle.mp3", 
+    piosenka: "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/dwaMotyleNaRabatcePiosenka.mp3", 
+
+    // Motylki położone na ilustracji w procentach od lewej i góry.
+    motylki: [
+     { x: 80, y: 30, do: "M1", opis: "Zobacz lamę" },
+    ],
+
+    // Ćwiczeń można dopisywać dowolnie dużo.
+    cwiczenia: [
+      // { nazwa: "Znajdź lotkę", do: "L1" },
+    ]
+  },
+
 M: {
     nazwa: "M m",
     obraz: "m.png",
@@ -227,7 +254,7 @@ Tam mata.`,
 
     // Motylki położone na ilustracji w procentach od lewej i góry.
     motylki: [
-      // { x: 80, y: 30, do: "L1", opis: "Zobacz lamę" },
+     { x: 80, y: 30, do: "M1", opis: "Zobacz lamę" },
     ],
 
     // Ćwiczeń można dopisywać dowolnie dużo.
@@ -235,7 +262,7 @@ Tam mata.`,
       // { nazwa: "Znajdź lotkę", do: "L1" },
     ]
   },
-
+    
 
 K: {
     nazwa: "K k",
@@ -251,6 +278,85 @@ K: {
     Tak! Tak!`,
     czytanka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/K_czytanka_oko.mp3", 
     piosenka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/K_piosenka_oko1.mp3", 
+
+    // Motylki położone na ilustracji w procentach od lewej i góry.
+    motylki: [
+             { x: 30, y: 50, do: "K1", opis: "kula" },
+             { x: 80, y: 30, do: "K2", opis: "koty" },
+             { x: 50, y: 10, do: "K3", opis: "mak" },
+        
+    ],
+
+    // Ćwiczeń można dopisywać dowolnie dużo.
+    cwiczenia: [
+      // { nazwa: "Znajdź lotkę", do: "L1" },
+    ]
+  },
+
+    K1: {
+    nazwa: "K1",
+    obraz: "k1.png",
+    opis: "kula",
+    tekst: `Dumała kula nad ranem: 
+    - Czy kule to bańki mydlane? 
+    - Czy kula w środku jest pusta? 
+    - Czy kula ma oczy i usta? 
+    - Czy kula się turla, czy kula? 
+    - A kiedy kula się skuli, 
+    to co pozostaje z tej kuli?
+    
+Dumała aż po kolację: 
+- Czy kule lubią wakacje? 
+- Czy kula o kulach chadza? 
+- Czy kula u nogi przeszkadza?
+- Czy sfera ją ogranicza? 
+- A kiedy kula już zaśnie, 
+czy będzie kulą? 
+No właśnie!`,
+    czytanka: "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/dumalaKulaNadRanemPiosenka.mp3", 
+    piosenka: "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/dumala%20kula.mp", 
+
+    // Motylki położone na ilustracji w procentach od lewej i góry.
+    motylki: [
+      // { x: 80, y: 30, do: "L1", opis: "Zobacz lamę" },
+    ],
+
+    // Ćwiczeń można dopisywać dowolnie dużo.
+    cwiczenia: [
+      // { nazwa: "Znajdź lotkę", do: "L1" },
+    ]
+  },
+
+
+    K2: {
+    nazwa: "K2",
+    obraz: "k.png",
+    opis: "koty",
+    tekst: `
+    
+    `,
+    czytanka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/xxx.mp3", 
+    piosenka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/xxx.mp3", 
+
+    // Motylki położone na ilustracji w procentach od lewej i góry.
+    motylki: [
+      // { x: 80, y: 30, do: "L1", opis: "Zobacz lamę" },
+    ],
+
+    // Ćwiczeń można dopisywać dowolnie dużo.
+    cwiczenia: [
+      // { nazwa: "Znajdź lotkę", do: "L1" },
+    ]
+  },
+
+
+    K3: {
+    nazwa: "maki",
+    obraz: "k3.png",
+    opis: "maki",
+    tekst: ``,
+    czytanka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/xxx", 
+    piosenka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/xxx", 
 
     // Motylki położone na ilustracji w procentach od lewej i góry.
     motylki: [
