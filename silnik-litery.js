@@ -81,6 +81,20 @@ function pokazCzytanke(miejsce, tekst) {
 }
 
 function uruchom() {
+  // Podplansza A2, E3, SZ1 itp. wraca do własnej literki.
+  const poz = kolejnosc.indexOf(id);
+  if (poz >= 0) {
+    przygotujStrzalke($("poprzednia"), kolejnosc[poz - 1], "‹");
+    przygotujStrzalke($("nastepna"), kolejnosc[poz + 1], "›");
+  } else {
+    const rodzic = dane?.rodzic || id.replace(/\d+$/, "");
+    const powrot = $("poprzednia");
+    przygotujStrzalke(powrot, rodzic !== id ? rodzic : null, "‹");
+    powrot.setAttribute("aria-label", "Powrót do literki " + rodzic);
+    $("nastepna").classList.add("pusta-strzalka");
+    $("nastepna").setAttribute("aria-hidden", "true");
+  }
+
   if (!dane) {
     $("litera").textContent = id;
     $("tresc").textContent = "Ta plansza jeszcze powstaje.";
@@ -91,9 +105,7 @@ function uruchom() {
   $("ilustracja").alt = dane.opis;
   pokazCzytanke($("tekst"), dane.tekst);
 
-  const poz = kolejnosc.indexOf(id);
-  przygotujStrzalke($("poprzednia"), kolejnosc[poz - 1], "‹");
-  przygotujStrzalke($("nastepna"), kolejnosc[poz + 1], "›");
+
 
   panel($("pokaz-tekst"), $("tekst"), "Schowaj tekst", "Pokaż tekst");
   panel($("pokaz-cwiczenia"), $("cwiczenia"), "Schowaj zabawy", "Zabawy i ćwiczenia ⌄");
@@ -126,14 +138,22 @@ function uruchom() {
   podepnijDzwiek($("spiewaj"), dane.piosenka);
   audio.addEventListener("ended", zatrzymaj);
 
-  for (const motyl of dane.motylki || []) {
+  // Dawne motylki pozostają w danych; teraz pokazują się jako iskierki.
+  for (const [i, motyl] of (dane.motylki || []).entries()) {
     const link = document.createElement("a");
-    link.className = "motylek";
+    link.className = "motylek magia";
     link.style.left = motyl.x + "%";
     link.style.top = motyl.y + "%";
-    link.textContent = "🦋";
+    link.style.setProperty("--opoznienie", (i % 5) * .65 + "s");
     link.href = adres(motyl.do);
-    link.setAttribute("aria-label", motyl.opis);
+    link.setAttribute("aria-label", motyl.opis || "Odkryj czytankę");
+    for (let j = 0; j < 3; j++) {
+      const iskra = document.createElement("span");
+      iskra.className = "iskierka";
+      iskra.setAttribute("aria-hidden", "true");
+      iskra.textContent = "✦";
+      link.append(iskra);
+    }
     $("motylki").append(link);
   }
 
