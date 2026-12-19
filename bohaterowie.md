@@ -27,5 +27,15 @@ Mała ściągawka na przyszłe ilustracje. Chcemy, by dzieci mogły rozpoznawać
 Przypisanie imion Ela i Ola do dziewczynek na ilustracji jest umowne – można je zamienić.
 Ubrania można zmieniać zależnie od sytuacji, pory roku i tekstu. Ważniejsze są włosy, twarz, wiek i charakter postaci.
 
+## Kama
+[Ilustracja wzorcowa – K2, Tomek i Kama z kotami](k2.png)
+- Dziewczynka w wieku wczesnoszkolnym. Proste, jasnobrązowe włosy do brody, z niebieską spinką; lekko piegowata, pogodna twarz.
+- Na pierwszej ilustracji: kremowa bluzeczka, przygaszona szałwiowa sukienka na szelkach.
+
+## Koko i Motka
+[Ilustracja wzorcowa – K2](k2.png)
+- Koko: kot Tomka, rudy pręgowany z białą piersią i białymi łapkami, wyjątkowo przywiązany do chłopca.
+- Motka: kotka Kamy, trójkolorowa – czarne, rude i białe łaty.
+
 ## Styl wspólny
 Ciepła akwarelowa ilustracja książkowa, subtelna faktura papieru, delikatna kreska, przygaszona oliwka, krem, ochra, ciepłe brązy. Naturalne proporcje dzieci, pogodne twarze. Pionowe kompozycje 3:4 z miejscem na guziczki, bez napisów w samych ilustracjach.
