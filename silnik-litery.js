@@ -119,6 +119,8 @@ function uruchom() {
   $("litera").textContent = dane.nazwa;
   $("ilustracja").src = dane.obraz;
   $("ilustracja").alt = dane.opis;
+  // Opcjonalny układ do czytanek złożonych głównie z obrazków.
+  $("tekst").classList.toggle("uklad-obrazkowy", dane.uklad === "obrazkowy");
   pokazCzytanke($("tekst"), dane.tekst);
 
 

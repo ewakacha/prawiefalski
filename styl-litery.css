@@ -117,3 +117,16 @@ main { overflow-y: auto; min-height: 0; }
   object-fit: contain;
   vertical-align: -.23em;
 }
+
+/* Opcjonalny układ obrazkowy; włącz go w danych: uklad: "obrazkowy". */
+.czytanka.uklad-obrazkowy {
+  text-align: center;
+  line-height: 1.85;
+}
+.uklad-obrazkowy .obrazek-w-tekscie {
+  width: 2.4em;
+  max-width: 2.4em;
+  height: 1.65em;
+  margin-inline: .35em;
+  vertical-align: -.35em;
+}
