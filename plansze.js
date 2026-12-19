@@ -2,6 +2,36 @@
 const kolejnosc = ["O","T","A","M","K","L","I","E","D"];
 
 const plansze = {
+
+O: {
+    nazwa: "O o",
+    obraz: "o.png",
+    opis: "olbrzym",
+    tekst: `O,
+[książka] o [świat],
+[sen] o [kometa],
+[piosenka] o [mewy],
+[zagadka] o [drzewa].
+
+O,
+[bajka] o [zima],
+[film] o [olbrzym],
+[marzenia] o [góry],
+[rozmowa] o [chmury].`,
+    czytanka: "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/xxx.mp3", 
+    piosenka: "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/xxx.mp3", 
+
+    // Motylki położone na ilustracji w procentach od lewej i góry.
+    motylki: [
+      // { x: 80, y: 30, do: "L1", opis: "Zobacz lamę" },
+    ],
+
+    // Ćwiczeń można dopisywać dowolnie dużo.
+    cwiczenia: [
+      // { nazwa: "Znajdź lotkę", do: "L1" },
+    ]
+  },
+    
 T: {
     nazwa: "T t",
     obraz: "t.png",
