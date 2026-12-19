@@ -36,8 +36,8 @@ O! Ile tam etoli!
 A kto ❤️ etole?
 Ela, Ola i...
 mole!`,
-    czytanka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/I_startowa_BOOK.mp3", 
-    piosenka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/I_startowa_PIOS.mp3", 
+    czytanka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/E_startowa_BOOK.mp3", 
+    piosenka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/E_startowa_PIOS.mp3", 
 
     // Motylki położone na ilustracji w procentach od lewej i góry.
     motylki: [
