@@ -38,6 +38,22 @@ const obrazkiCzytanki = {
   "planety": "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/mobilne/planety.png",
   "skarbonka": "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/mobilne/skarbonka.png",
   "monety": "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/mobilne/monety.png",
+  "koń": "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/mobilne/kon.png",
+  "źrebak": "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/mobilne/zrebak.png",
+  "pies": "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/mobilne/pies.png",
+  "szczeniak": "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/mobilne/szczeniak.png",
+  "kogut": "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/mobilne/kogut.png",
+  "pisklę": "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/mobilne/piskle.png",
+  "kot": "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/mobilne/kot.png",
+  "kociątko": "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/mobilne/kociatko.png",
+  "kaczor": "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/mobilne/kaczor.png",
+  "kaczątko": "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/mobilne/kaczatko.png",
+  "baran": "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/mobilne/baran.png",
+  "jagnię": "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/mobilne/jagnie.png",
+  "byk": "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/mobilne/byk.png",
+  "cielątko": "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/mobilne/cielatko.png",
+  "prosiak": "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/mobilne/prosiak.png",
+  "prosiątko": "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/mobilne/prosiatko.png",
 };
 
 // Znaczniki w nawiasach kwadratowych zamieniają się na plamki lub obrazki.
