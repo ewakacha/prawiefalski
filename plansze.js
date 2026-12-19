@@ -35,7 +35,7 @@ O: {
   },
 
 o1: {
-    nazwa: "o1",
+    nazwa: "zero",
     obraz: "o1.png",
     opis: "zero",
     tekst: `O - to litera
@@ -55,15 +55,15 @@ o1: {
   },
 
 o2: {
-    nazwa: "o2",
+    nazwa: "osy",
     obraz: "o2.png",
     opis: "zero",
     tekst: `Osa lubi lody,
     Osa lubi sok.
     Kto dał osom wody?
     Wody dał im smok.`,
-    czytanka: "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/osaLubiLodyPiosenka.mp3", 
-    piosenka: "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/osa_lubi_lody.mp3", 
+    czytanka: "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/osa_lubi_lody.mp3", 
+    piosenka: "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/osaLubiLodyPiosenka.mp3", 
 
     // Motylki położone na ilustracji w procentach od lewej i góry.
     motylki: [
