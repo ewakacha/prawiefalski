@@ -330,7 +330,7 @@ No właśnie!`,
 
     K2: {
     nazwa: "koty",
-    obraz: "k.png",
+    obraz: "k2.png",
     opis: "koty",
     tekst: `
     To Koko.
