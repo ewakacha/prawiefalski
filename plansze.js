@@ -161,6 +161,49 @@ A to?
 
     // Motylki położone na ilustracji w procentach od lewej i góry.
     motylki: [
+       { x: 80, y: 30, do: "A1", opis: "alejka" },
+    ],
+
+    // Ćwiczeń można dopisywać dowolnie dużo.
+    cwiczenia: [
+      // { nazwa: "Znajdź lotkę", do: "L1" },
+    ]
+  },
+
+
+A1: {
+    nazwa: "alejka",
+    obraz: "t2.png",
+    opis: "alejka",
+    tekst: `Tu uliczka, tam alejka,
+a w alejce czarodziejka.
+Czarodziejka z neseserem
+po miasteczku gna rowerem,
+by w sklepiku, tuż za skwerem
+kupić pyszne rurki z serem.
+
+Tutaj bulwar, tam ryneczek,
+Baba-Jaga rurki piecze.
+Hokus Pokus, Czary Mary!
+Z rurek sypią się talary.
+
+Tu alejka, tam ulica, 
+na ulicy czarownica.
+Czarownica z wielkim workiem
+po miasteczku gna motorkiem,
+by w cukierni 'Pod Faworkiem'
+kupić tort z magicznym wzorkiem.
+
+Tutaj deptak, tam ryneczek,
+Baba-Jaga torty piecze.
+Hokus Pokus, Czary Mary!
+Z tortów sypią się talary.
+`,
+    czytanka: "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/tu%20alejka%20tam%20ryneczek.mp3", 
+    piosenka: "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/tuUliczkaPiosenka.mp3", 
+
+    // Motylki położone na ilustracji w procentach od lewej i góry.
+    motylki: [
       // { x: 80, y: 30, do: "L1", opis: "Zobacz lamę" },
     ],
 
