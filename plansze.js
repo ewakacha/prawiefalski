@@ -30,14 +30,14 @@ O! Ta lama ma kakao!`,
 I: {
     nazwa: "I i",
     obraz: "i.png",
-    opis: "",
+    opis: "Ola i Ela mierzą etole",
     tekst: `To toaletka Eli i Oli.
 O! Ile tam etoli!
-A to ❤️ etole?
+A kto ❤️ etole?
 Ela, Ola i...
 mole!`,
-    czytanka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/start_I_BOOK.mp3", 
-    piosenka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/start_I_PIOS.mp3", 
+    czytanka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/I_startowa_BOOK.mp3", 
+    piosenka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/I_startowa_PIOS.mp3", 
 
     // Motylki położone na ilustracji w procentach od lewej i góry.
     motylki: [
