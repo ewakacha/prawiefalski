@@ -45,7 +45,7 @@ O1: {
 
     // Motylki położone na ilustracji w procentach od lewej i góry.
     motylki: [
-     { x: 80, y: 30, do: "O1", opis: "zero" },
+     //{ x: 80, y: 30, do: "O1", opis: "zero" },
     ],
 
     // Ćwiczeń można dopisywać dowolnie dużo.
@@ -67,7 +67,7 @@ O2: {
 
     // Motylki położone na ilustracji w procentach od lewej i góry.
     motylki: [
-     { x: 80, y: 30, do: "O1", opis: "zero" },
+     //{ x: 80, y: 30, do: "O1", opis: "zero" },
     ],
 
     // Ćwiczeń można dopisywać dowolnie dużo.
