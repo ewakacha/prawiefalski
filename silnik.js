@@ -6,12 +6,15 @@ const dwuznaki = "sz cz rz ch dz dź dż".split(" ");
 // Na przykład: A: "litery/a.html",
 // Na razie wszystkie literki otwierają okienko próbne.
 const strony = {
-  // A: "litery/a.html",
+  O: "litera.html?litera=O",
+  T: "litera.html?litera=T",
+  A: "litera.html?litera=A",
   M: "litera.html?litera=M",
   K: "litera.html?litera=K",
+  L: "litera.html?litera=L",
   I: "litera.html?litera=I",
   E: "litera.html?litera=E",
-  L: "litera.html?litera=L",
+  D: "litera.html?litera=D",
 };
 
 const proba = document.getElementById("proba");
