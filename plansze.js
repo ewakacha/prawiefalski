@@ -215,7 +215,7 @@ Z tortów sypią się talary.
     
 
 M1: {
-    nazwa: "M1",
+    nazwa: "motyle",
     obraz: "m1.png",
     opis: "motyle",
     tekst: `Dwa motyle na rabatce, 
@@ -232,7 +232,7 @@ i tak z wody go wyłowi!`,
 
     // Motylki położone na ilustracji w procentach od lewej i góry.
     motylki: [
-     { x: 80, y: 30, do: "M1", opis: "Zobacz lamę" },
+    // { x: 80, y: 30, do: "M1", opis: "xxx" },
     ],
 
     // Ćwiczeń można dopisywać dowolnie dużo.
@@ -254,7 +254,7 @@ Tam mata.`,
 
     // Motylki położone na ilustracji w procentach od lewej i góry.
     motylki: [
-     { x: 80, y: 30, do: "M1", opis: "Zobacz lamę" },
+     { x: 80, y: 30, do: "M1", opis: "motyle" },
     ],
 
     // Ćwiczeń można dopisywać dowolnie dużo.
@@ -294,7 +294,7 @@ K: {
   },
 
     K1: {
-    nazwa: "K1",
+    nazwa: "kula",
     obraz: "k1.png",
     opis: "kula",
     tekst: `Dumała kula nad ranem: 
@@ -313,8 +313,8 @@ Dumała aż po kolację:
 - A kiedy kula już zaśnie, 
 czy będzie kulą? 
 No właśnie!`,
-    czytanka: "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/dumalaKulaNadRanemPiosenka.mp3", 
-    piosenka: "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/dumala%20kula.mp", 
+    czytanka: "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/dumala%20kula.mp3", 
+    piosenka: "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/dumalaKulaNadRanemPiosenka.mp3", 
 
     // Motylki położone na ilustracji w procentach od lewej i góry.
     motylki: [
@@ -329,14 +329,20 @@ No właśnie!`,
 
 
     K2: {
-    nazwa: "K2",
+    nazwa: "koty",
     obraz: "k.png",
     opis: "koty",
     tekst: `
+    To Koko.
+    Koko to kot Tomka.
+    Koko ❤️ Tomka.
     
+    A Kama ma kotka?
+    Tak, oto Motka.
+    Motka to kotka.
     `,
-    czytanka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/xxx.mp3", 
-    piosenka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/xxx.mp3", 
+    czytanka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/motki_BOOK.mp3", 
+    piosenka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/ToKoko_PIOS.mp3", 
 
     // Motylki położone na ilustracji w procentach od lewej i góry.
     motylki: [
