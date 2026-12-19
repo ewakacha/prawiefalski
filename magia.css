@@ -20,15 +20,17 @@
   font: normal 22px/1 Georgia, serif;
   opacity: 0;
   animation: czarowanie 4.8s ease-in-out infinite;
-  animation-delay: var(--opoznienie, 0s);
+  /* Ujemne opóźnienia uruchamiają wszystkie fazy od razu. */
+  animation-delay: calc(var(--opoznienie, 0s) - 9.6s);
 }
-.iskierka:nth-child(1) { left: 17px; top: 12px; }
-.iskierka:nth-child(2) { left: 5px; top: 5px; font-size: 13px; animation-delay: calc(var(--opoznienie, 0s) + .17s); }
-.iskierka:nth-child(3) { right: 3px; bottom: 8px; font-size: 15px; animation-delay: calc(var(--opoznienie, 0s) + .35s); }
+/* Trzy wierzchołki trójkąta; błyski przesunięte o 1/3 cyklu. */
+.iskierka:nth-child(1) { left: 23px; top: 3px; }
+.iskierka:nth-child(2) { left: 4px; top: 24px; font-size: 13px; animation-delay: calc(var(--opoznienie, 0s) - 8s); }
+.iskierka:nth-child(3) { right: 4px; bottom: 4px; font-size: 15px; animation-delay: calc(var(--opoznienie, 0s) - 6.4s); }
 @keyframes czarowanie {
   0%, 62%, 100% { opacity: 0; transform: scale(.65) translateY(3px); }
-  13%, 29% { opacity: 1; transform: scale(1) translateY(0); }
-  46% { opacity: .65; transform: scale(.82) translateY(-4px); }
+  12%, 38% { opacity: 1; transform: scale(1) translateY(0); }
+  52% { opacity: .65; transform: scale(.82) translateY(-4px); }
 }
 .motylek:focus-visible .iskierka, .motylek:hover .iskierka { opacity: 1; animation: none; }
 @media (prefers-reduced-motion: reduce) {
