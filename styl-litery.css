@@ -78,41 +78,6 @@ main { overflow-y: auto; min-height: 0; }
 /* Magia: trzy ciepłe iskierki, bez stałej ikonki ani ramki. */
 #motylki { position: absolute; inset: 0; pointer-events: none; z-index: 1; }
 .przyciski { z-index: 2; }
-.motylek {
-  position: absolute;
-  transform: translate(-50%, -50%);
-  display: block;
-  width: 52px;
-  height: 52px;
-  pointer-events: auto;
-  border-radius: 50%;
-  text-decoration: none;
-  cursor: pointer;
-  -webkit-tap-highlight-color: transparent;
-}
-.motylek:focus-visible { outline: 2px solid #fff4bf; outline-offset: 3px; }
-.iskierka {
-  position: absolute;
-  pointer-events: none;
-  color: #fff3ad;
-  text-shadow: 0 0 3px #8f5a1d, 0 0 8px #f7c75e, 0 0 13px #fff3ad;
-  font: normal 22px/1 Georgia, serif;
-  opacity: 0;
-  animation: czarowanie 4.8s ease-in-out infinite;
-  animation-delay: var(--opoznienie, 0s);
-}
-.iskierka:nth-child(1) { left: 17px; top: 12px; }
-.iskierka:nth-child(2) { left: 5px; top: 5px; font-size: 13px; animation-delay: calc(var(--opoznienie, 0s) + .17s); }
-.iskierka:nth-child(3) { right: 3px; bottom: 8px; font-size: 15px; animation-delay: calc(var(--opoznienie, 0s) + .35s); }
-@keyframes czarowanie {
-  0%, 62%, 100% { opacity: 0; transform: scale(.65) translateY(3px); }
-  13%, 29% { opacity: 1; transform: scale(1) translateY(0); }
-  46% { opacity: .65; transform: scale(.82) translateY(-4px); }
-}
-.motylek:focus-visible .iskierka, .motylek:hover .iskierka { opacity: 1; animation: none; }
-@media (prefers-reduced-motion: reduce) {
-  .iskierka { animation: none; opacity: .9; }
-}
 .pusta-strzalka { visibility: hidden; }
 .zabawy { min-height: 39px; width: min(100%, 420px); }
 .czytanka, .cwiczenia {
