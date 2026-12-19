@@ -18,8 +18,8 @@ O,
 [film] o [olbrzym],
 [marzenia] o [góry],
 [rozmowa] o [chmury].`,
-    czytanka: "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/xxx.mp3", 
-    piosenka: "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/xxx.mp3", 
+    czytanka: "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/O1_BOOK.mp3", 
+    piosenka: "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/O1_PIOS.mp3", 
 
     // Motylki położone na ilustracji w procentach od lewej i góry.
     motylki: [
