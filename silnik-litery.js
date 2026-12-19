@@ -25,6 +25,24 @@ function panel(guzik, zawartosc, otwarty, zamkniety) {
   };
 }
 
+// W czytance [czerwony] i [niebieski] zamieniają się w plamki farby.
+function pokazCzytanke(miejsce, tekst) {
+  miejsce.textContent = "";
+  const czesci = String(tekst || "").split(/(\[czerwony\]|\[niebieski\])/g);
+  for (const czesc of czesci) {
+    if (czesc === "[czerwony]" || czesc === "[niebieski]") {
+      const kolor = czesc.slice(1, -1);
+      const plamka = document.createElement("span");
+      plamka.className = "plamka " + kolor;
+      plamka.setAttribute("role", "img");
+      plamka.setAttribute("aria-label", kolor);
+      miejsce.append(plamka);
+    } else {
+      miejsce.append(document.createTextNode(czesc));
+    }
+  }
+}
+
 function uruchom() {
   if (!dane) {
     $("litera").textContent = id;
@@ -34,7 +52,7 @@ function uruchom() {
   $("litera").textContent = dane.nazwa;
   $("ilustracja").src = dane.obraz;
   $("ilustracja").alt = dane.opis;
-  $("tekst").textContent = dane.tekst;
+  pokazCzytanke($("tekst"), dane.tekst);
 
   const poz = kolejnosc.indexOf(id);
   przygotujStrzalke($("poprzednia"), kolejnosc[poz - 1], "‹");
