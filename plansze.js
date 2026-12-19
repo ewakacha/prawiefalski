@@ -8,16 +8,16 @@ O: {
     obraz: "o.png",
     opis: "olbrzym",
     tekst: `O,
-[książka] o [świat],
-[sen] o [kometa],
-[piosenka] o [mewy],
-[zagadka] o [drzewa].
+     [książka]   o   [świat],
+     [sen]   o   [kometa],
+     [piosenka]   o   [mewy],
+     [zagadka]   o   [drzewa].
 
 O,
-[bajka] o [zima],
-[film] o [olbrzym],
-[marzenia] o [góry],
-[rozmowa] o [chmury].`,
+     [bajka]   o   [zima],
+     [film]   o   [olbrzym],
+     [marzenia]   o   [góry],
+     [rozmowa]   o   [chmury].`,
     czytanka: "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/O1_BOOK.mp3", 
     piosenka: "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/O1_PIOS.mp3", 
 
