@@ -427,7 +427,7 @@ I gra.
 Pięknie gra, wspaniale!
 Wiatr harfista,
 wielki talent!`,
-    czytanka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/L.mp3", 
+    czytanka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/latawce_BOOK.mp3", 
     piosenka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/LatawcePIOS2.mp3", 
 
     // Motylki położone na ilustracji w procentach od lewej i góry.
