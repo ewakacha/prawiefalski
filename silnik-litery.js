@@ -54,6 +54,22 @@ const obrazkiCzytanki = {
   "cielątko": "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/mobilne/cielatko.png",
   "prosiak": "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/mobilne/prosiak.png",
   "prosiątko": "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/mobilne/prosiatko.png",
+  "książka": "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/mobilne/ksiazka.png",
+  "świat": "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/mobilne/swiat.png",
+  "sen": "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/mobilne/sen.png",
+  "kometa": "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/mobilne/kometa.png",
+  "piosenka": "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/mobilne/piosenka.png",
+  "mewy": "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/mobilne/mewy.png",
+  "zagadka": "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/mobilne/zagadka.png",
+  "drzewa": "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/mobilne/drzewa.png",
+  "bajka": "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/mobilne/bajka.png",
+  "zima": "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/mobilne/zima.png",
+  "film": "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/mobilne/film.png",
+  "olbrzym": "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/mobilne/olbrzym.png",
+  "marzenia": "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/mobilne/marzenia.png",
+  "góry": "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/mobilne/gory.png",
+  "rozmowa": "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/mobilne/rozmowa.png",
+  "chmury": "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/mobilne/chmury.png",
 };
 
 // Znaczniki w nawiasach kwadratowych zamieniają się na plamki lub obrazki.
