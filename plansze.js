@@ -391,7 +391,7 @@ O! Ta lama ma kakao!`,
 
     // Motylki położone na ilustracji w procentach od lewej i góry.
     motylki: [
-      // { x: 80, y: 30, do: "L1", opis: "Zobacz lamę" },
+      { x: 80, y: 30, do: "L1", opis: "latawce" },
     ],
 
     // Ćwiczeń można dopisywać dowolnie dużo.
@@ -400,7 +400,48 @@ O! Ta lama ma kakao!`,
     ]
   },
 
-  
+  L1: {
+    nazwa: "L1",
+    obraz: "l1.png",
+    opis: "latawce",
+    tekst: `Leżę sobie na trawce
+i podziwiam latawce:
+Ach!
+Ten ciemnozielony
+ma cztery ogony
+i chwali się nimi jak paw.
+
+Tuż nad nim dwie kaczki,
+latawce bliźniaczki,
+nurkują w obłoki, 
+jak w staw.
+
+A tamten wygląda 
+jak wąż anakonda!
+Czyżby znalazł tam, wysoko,
+niewidzialne Orinoko?
+
+Wiatr za linki lekko szarpie,
+mówi: Będę grał na harfie!
+I gra.
+Pięknie gra, wspaniale!
+Wiatr harfista,
+wielki talent!`,
+    czytanka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/LatawcePIOS1.mp3", 
+    piosenka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/LatawcePIOS2.mp3", 
+
+    // Motylki położone na ilustracji w procentach od lewej i góry.
+    motylki: [
+      //{ x: 80, y: 30, do: "L1", opis: "latawce" },
+    ],
+
+    // Ćwiczeń można dopisywać dowolnie dużo.
+    cwiczenia: [
+      // { nazwa: "Znajdź lotkę", do: "L1" },
+    ]
+  },
+
+    
 E: {
     nazwa: "E e",
     obraz: "e.png",
