@@ -27,7 +27,7 @@ O! Ta lama ma kakao!`,
   }
 
   
-L: {
+I: {
     nazwa: "I i",
     obraz: "i.png",
     opis: "",
