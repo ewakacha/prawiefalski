@@ -7,13 +7,13 @@ O: {
     nazwa: "O o",
     obraz: "o.png",
     opis: "olbrzym",
-    tekst: `O,
+    tekst: `O!
      [książka]   o   [świat],
      [sen]   o   [kometa],
      [piosenka]   o   [mewy],
      [zagadka]   o   [drzewa].
 
-O,
+           O!
      [bajka]   o   [zima],
      [film]   o   [olbrzym],
      [marzenia]   o   [góry],
@@ -23,7 +23,7 @@ O,
 
     // Motylki położone na ilustracji w procentach od lewej i góry.
     motylki: [
-      // { x: 80, y: 30, do: "L1", opis: "Zobacz lamę" },
+     { x: 80, y: 30, do: "O1", opis: "zero" },
     ],
 
     // Ćwiczeń można dopisywać dowolnie dużo.
