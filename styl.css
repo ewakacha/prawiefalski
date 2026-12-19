@@ -22,7 +22,7 @@ main {
 /* Okładka: obrazek zawsze mieści się w szerokości ekranu */
 .okladka {
   position: relative;
-  outline: 2px solid red;
+ /* outline: 2px solid red;*/
 }
 .okladka img {
   display: block;
