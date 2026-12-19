@@ -32,7 +32,10 @@ A: {
     tekst: `[koń] to tata [źrebak].
 [pies] to tata [szczeniak].
 [kogut] to tata [pisklę].
+A to?
 [kaczor] to tata [kaczątko].
+[baran] to tata [jagnię].
+[byk] to tata [cielątko].
 A to?
 `,
     czytanka: "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/Konik%20to%20tata.mp3", 
