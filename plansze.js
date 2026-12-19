@@ -427,7 +427,7 @@ I gra.
 Pięknie gra, wspaniale!
 Wiatr harfista,
 wielki talent!`,
-    czytanka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/LatawcePIOS1.mp3", 
+    czytanka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/L.mp3", 
     piosenka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/LatawcePIOS2.mp3", 
 
     // Motylki położone na ilustracji w procentach od lewej i góry.
@@ -481,7 +481,7 @@ Tam makatka Ali.`,
 
     // Motylki położone na ilustracji w procentach od lewej i góry.
     motylki: [
-      // { x: 80, y: 30, do: "L1", opis: "Zobacz lamę" },
+     { x: 80, y: 30, do: "I1", opis: "wyliczanka" },
     ],
 
     // Ćwiczeń można dopisywać dowolnie dużo.
@@ -492,7 +492,31 @@ Tam makatka Ali.`,
 
 
 
+I1: {
+    nazwa: "I1",
+    obraz: "i1.png",
+    opis: "klitka",
+    tekst: `kalka i lalkak
+    lamka i kitka
+    kotka i lotka
+    kilim i klitka
+    makatka i klatka
+    kakao i kit
+    tomik i komik
+    koala i mit`,
+    czytanka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/I_wyliczanka_BOOK.mp3", 
+    piosenka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/I_wyliczanka_PIOS.mp3", 
 
+    // Motylki położone na ilustracji w procentach od lewej i góry.
+    motylki: [
+      // { x: 80, y: 30, do: "L1", opis: "Zobacz lamę" },
+    ],
+
+    // Ćwiczeń można dopisywać dowolnie dużo.
+    cwiczenia: [
+      // { nazwa: "Znajdź lotkę", do: "L1" },
+    ]
+  },
 
 
 
