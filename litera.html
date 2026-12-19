@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f3e7">
+  <title>prawieFalski</title>
+  <link rel="stylesheet" href="styl-litery.css">
+  <script src="plansze.js" defer></script>
+  <script src="silnik-litery.js" defer></script>
+</head>
+<body>
+  <!-- Ten pasek zostaje na swoim miejscu przy przewijaniu. -->
+  <header class="nawigacja">
+    <a class="guzik" href="index.html" aria-label="Strona startowa">⌂</a>
+    <a class="guzik strzalka" id="poprzednia" aria-label="Poprzednia literka">‹</a>
+    <h1 id="litera"></h1>
+    <a class="guzik strzalka" id="nastepna" aria-label="Następna literka">›</a>
+  </header>
+
+  <!-- Przewija się tylko wnętrze, nie pasek nad nim. -->
+  <main id="tresc">
+    <section class="plansza">
+      <div class="obrazek">
+        <img id="ilustracja" alt="">
+        <div id="motylki"></div>
+        <div class="przyciski">
+          <button id="czytaj" class="guzik" aria-label="Odsłuchaj czytankę" disabled>▣ Czytaj</button>
+          <button id="spiewaj" class="guzik" aria-label="Odsłuchaj piosenkę" disabled>♫ Śpiewaj</button>
+          <button id="pokaz-tekst" class="guzik" aria-expanded="false" aria-controls="tekst">Pokaż tekst</button>
+        </div>
+      </div>
+      <button class="guzik zabawy" id="pokaz-cwiczenia" aria-expanded="false" aria-controls="cwiczenia">Zabawy i ćwiczenia ⌄</button>
+    </section>
+    <section id="tekst" class="czytanka" hidden></section>
+    <section id="cwiczenia" class="cwiczenia" hidden></section>
+  </main>
+  <audio id="audio" preload="none"></audio>
+</body>
+</html>

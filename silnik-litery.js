@@ -1,0 +1,94 @@
+// Wybieramy planszę z adresu, np. litera.html?litera=L.
+const id = new URLSearchParams(location.search).get("litera") || "L";
+const dane = plansze[id];
+const $ = id => document.getElementById(id);
+const adres = nazwa => "litera.html?litera=" + encodeURIComponent(nazwa);
+
+function przygotujStrzalke(element, nazwa, znak) {
+  element.textContent = nazwa ? znak === "‹" ? znak + " " + nazwa : nazwa + " " + znak : znak;
+  if (nazwa && plansze[nazwa]) {
+    element.href = adres(nazwa);
+    element.removeAttribute("aria-disabled");
+  } else {
+    element.setAttribute("aria-disabled", "true");
+  }
+}
+
+function panel(guzik, zawartosc, otwarty, zamkniety) {
+  guzik.onclick = () => {
+    const pokaz = zawartosc.hidden;
+    zawartosc.hidden = !pokaz;
+    guzik.textContent = pokaz ? otwarty : zamkniety;
+    guzik.setAttribute("aria-expanded", String(pokaz));
+    if (pokaz) zawartosc.scrollIntoView({ block: "start", behavior: "smooth" });
+    else $("tresc").scrollTo({ top: 0, behavior: "smooth" });
+  };
+}
+
+function uruchom() {
+  if (!dane) {
+    $("litera").textContent = id;
+    $("tresc").textContent = "Ta plansza jeszcze powstaje.";
+    return;
+  }
+  $("litera").textContent = dane.nazwa;
+  $("ilustracja").src = dane.obraz;
+  $("ilustracja").alt = dane.opis;
+  $("tekst").textContent = dane.tekst;
+
+  const poz = kolejnosc.indexOf(id);
+  przygotujStrzalke($("poprzednia"), kolejnosc[poz - 1], "‹");
+  przygotujStrzalke($("nastepna"), kolejnosc[poz + 1], "›");
+
+  panel($("pokaz-tekst"), $("tekst"), "Schowaj tekst", "Pokaż tekst");
+  panel($("pokaz-cwiczenia"), $("cwiczenia"), "Schowaj zabawy", "Zabawy i ćwiczenia ⌄");
+
+  // Jeden odtwarzacz. Ponowne dotknięcie zatrzymuje nagranie.
+  const audio = $("audio");
+  let aktywny = null;
+  let napis = "";
+  function zatrzymaj() {
+    audio.pause();
+    audio.currentTime = 0;
+    if (aktywny) aktywny.textContent = napis;
+    aktywny = null;
+  }
+  function podepnijDzwiek(guzik, src) {
+    if (!src) return;
+    guzik.disabled = false;
+    guzik.onclick = async () => {
+      if (aktywny === guzik) { zatrzymaj(); return; }
+      zatrzymaj();
+      aktywny = guzik;
+      napis = guzik.textContent;
+      audio.src = src;
+      guzik.textContent = "■ Stop";
+      try { await audio.play(); }
+      catch { zatrzymaj(); }
+    };
+  }
+  podepnijDzwiek($("czytaj"), dane.czytanka);
+  podepnijDzwiek($("spiewaj"), dane.piosenka);
+  audio.addEventListener("ended", zatrzymaj);
+
+  for (const motyl of dane.motylki || []) {
+    const link = document.createElement("a");
+    link.className = "motylek";
+    link.style.left = motyl.x + "%";
+    link.style.top = motyl.y + "%";
+    link.textContent = "🦋";
+    link.href = adres(motyl.do);
+    link.setAttribute("aria-label", motyl.opis);
+    $("motylki").append(link);
+  }
+
+  for (const cw of dane.cwiczenia || []) {
+    const link = document.createElement("a");
+    link.className = "guzik";
+    link.href = adres(cw.do);
+    link.textContent = cw.nazwa;
+    $("cwiczenia").append(link);
+  }
+  if (!(dane.cwiczenia || []).length) $("cwiczenia").textContent = "Zabawy jeszcze powstają.";
+}
+uruchom();

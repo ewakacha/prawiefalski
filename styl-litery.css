@@ -1,0 +1,90 @@
+:root {
+  --papier: #f7f3e7;
+  --oliwka: #526638;
+  --ramka: #a7b48b;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body {
+  margin: 0;
+  background: var(--papier);
+  color: var(--oliwka);
+  font-family: Arial, sans-serif;
+  height: 100dvh;
+  display: grid;
+  grid-template-rows: 54px minmax(0, 1fr);
+}
+/* Górny pasek poza przewijaną częścią. */
+.nawigacja {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  max-width: 520px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 5px 12px;
+}
+.nawigacja h1 { margin: 0; font-size: 30px; }
+.guzik {
+  color: var(--oliwka);
+  background: #f7f3e7ee;
+  border: 1px solid var(--ramka);
+  border-radius: 12px;
+  padding: 8px 10px;
+  text-decoration: none;
+  font: inherit;
+  font-weight: bold;
+  cursor: pointer;
+  text-align: center;
+}
+.guzik:disabled, .guzik[aria-disabled="true"] { opacity: .48; cursor: default; }
+.guzik:focus-visible { outline: 2px solid var(--oliwka); outline-offset: 2px; }
+.nawigacja .guzik { min-width: 44px; min-height: 40px; }
+.strzalka { font-size: 21px; padding: 5px; }
+main { overflow-y: auto; min-height: 0; }
+.plansza {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 0 8px 6px;
+}
+.obrazek {
+  position: relative;
+  /* Pionowa ilustracja 3:4; pozostaje miejsce na nawigację i zabawy. */
+  width: min(100%, 520px, calc((100dvh - 106px) * .75));
+}
+.obrazek img { display: block; width: 100%; height: auto; border-radius: 8px; }
+.przyciski {
+  position: absolute;
+  left: 3%;
+  right: 3%;
+  bottom: 3%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 5px;
+}
+.przyciski .guzik {
+  font-size: clamp(11px, 3.2vw, 15px);
+  padding: 8px 7px;
+  min-height: 37px;
+  box-shadow: 0 2px 6px #0002;
+}
+.motylek { position: absolute; transform: translate(-50%, -50%); font-size: 28px; }
+.zabawy { min-height: 39px; width: min(100%, 420px); }
+.czytanka, .cwiczenia {
+  max-width: 520px;
+  margin: 0 auto;
+  padding: 20px 20px 32px;
+}
+.czytanka {
+  white-space: pre-line;
+  font-size: clamp(23px, 6vw, 32px);
+  font-weight: 600;
+  line-height: 1.65;
+}
+.cwiczenia a { display: block; margin-bottom: 10px; }

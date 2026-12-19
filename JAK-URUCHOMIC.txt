@@ -1,0 +1,12 @@
+Do głównego katalogu swojego repozytorium prawiefalski wgraj:
+litera.html, styl-litery.css, silnik-litery.js, plansze.js i l.png.
+Nie zastępuj żadnego dotychczasowego pliku.
+
+W istniejącym silnik.js, w obiekcie strony, dodaj:
+  L: "litera.html?litera=L",
+
+Tekst, obraz i nagrania mieszkają w plansze.js.
+Aby włączyć dźwięk, wstaw adresy MP3 pomiędzy cudzysłowy przy czytanka i piosenka.
+Na razie K i I są szare, ponieważ ich plansze jeszcze nie istnieją.
+Domek prowadzi do index.html.
+W plansze.js można też dopisać motylki i odnośniki do ćwiczeń.
