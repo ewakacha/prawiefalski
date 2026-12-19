@@ -89,3 +89,19 @@ main { overflow-y: auto; min-height: 0; }
   line-height: 1.65;
 }
 .cwiczenia a { display: block; margin-bottom: 10px; }
+
+/* Kolorowe kleksy w tekście, bez konturów. */
+.plamka {
+  display: inline-block;
+  width: 1.12em;
+  height: .78em;
+  vertical-align: -.04em;
+  border-radius: 47% 54% 37% 49% / 54% 40% 58% 45%;
+  transform: rotate(-7deg);
+}
+.plamka.czerwony { background: #c84939; }
+.plamka.niebieski {
+  background: #3c70ad;
+  border-radius: 41% 52% 46% 37% / 59% 44% 48% 41%;
+  transform: rotate(7deg);
+}
