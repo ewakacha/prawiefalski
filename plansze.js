@@ -2,8 +2,53 @@
 const kolejnosc = ["O","T","A","M","K","L","I","E","D"];
 
 const plansze = {
+T: {
+    nazwa: "T t",
+    obraz: "t.png",
+    opis: "trawa krety",
+    tekst: `To trawa, to krety.
+To nuty, to flety.
+To teleskop, to planety.
+Tam skarbonka, to monety.`,
+    czytanka: "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/toTrawaOK_BOOK.mp3", 
+    piosenka: "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/toTrawaOK_PIOS.mp3", 
+
+    // Motylki położone na ilustracji w procentach od lewej i góry.
+    motylki: [
+      // { x: 80, y: 30, do: "L1", opis: "Zobacz lamę" },
+    ],
+
+    // Ćwiczeń można dopisywać dowolnie dużo.
+    cwiczenia: [
+      // { nazwa: "Znajdź lotkę", do: "L1" },
+    ]
+  },
 
 
+A: {
+    nazwa: "A a",
+    obraz: "a.png",
+    opis: "tatusiowie",
+    tekst: `[koń] to tata [źrebak].
+[pies] to tata [szczeniak].
+[kogut] to tata [pisklę].
+[kaczor] to tata [kaczątko].
+A to?
+`,
+    czytanka: "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/Konik%20to%20tata.mp3", 
+    piosenka: "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/Konik%20to%20tata%20%C5%BArebaczka..mp3", 
+
+    // Motylki położone na ilustracji w procentach od lewej i góry.
+    motylki: [
+      // { x: 80, y: 30, do: "L1", opis: "Zobacz lamę" },
+    ],
+
+    // Ćwiczeń można dopisywać dowolnie dużo.
+    cwiczenia: [
+      // { nazwa: "Znajdź lotkę", do: "L1" },
+    ]
+  },
+    
 
 M: {
     nazwa: "M m",
@@ -113,7 +158,7 @@ Ma 2 motki [niebieski] i 3 [czerwony].
   2 i 3 to 5
 A to Ala.
 A tam?
-Tam makatka Ali`,
+Tam makatka Ali.`,
     czytanka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/I_startowa_BOOK.mp3", 
     piosenka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/I_startowa_PIOS.mp3", 
 
