@@ -1,5 +1,5 @@
 // Tutaj mieszkają dane wszystkich literek i ich podplansz.
-const kolejnosc = ["O","T","A","M","K","L","I","E","D"];
+const kolejnosc = ["O","T","A","M","K","L","I","E","D","Y","B","N"];
 
 const plansze = {
 
@@ -518,7 +518,36 @@ I1: {
     ]
   },
 
+D: {
+    nazwa: "D d",
+    obraz: "d.png",
+    opis: "modele i modelki",
+    tekst: `To Adelka i dom Adelki.
+Tam Adelka ma modele.
+O, [samolot] Adelki lata!
+A te modele? [auto] [statek] 
 
+To Adam i dom Adama.
+Adam to atleta i komik!
+Ma medale i loki.
+Ale model! 
+
+A to lama - dama.
+Ma [korale] i kok.
+Ta Lotka to modelka!`,
+    czytanka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/D_startowa_BOOK.mp3", 
+    piosenka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/D_startowa_PIOS.mp3", 
+
+    // Motylki położone na ilustracji w procentach od lewej 
+    motylki: [
+     { x: 80, y: 30, do: "I1", opis: "wyliczanka" },
+    ],
+
+    // Ćwiczeń można dopisywać dowolnie dużo.
+    cwiczenia: [
+      // { nazwa: "Znajdź lotkę", do: "L1" },
+    ]
+  },
 
 
 
@@ -535,5 +564,40 @@ I1: {
 
 
   
-  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+//uwaga, końcowy nawias tam mam!    
 };
