@@ -401,7 +401,7 @@ O! Ta lama ma kakao!`,
   },
 
   L1: {
-    nazwa: "L1",
+    nazwa: "latawce",
     obraz: "l1.png",
     opis: "latawce",
     tekst: `Leżę sobie na trawce
@@ -493,11 +493,11 @@ Tam makatka Ali.`,
 
 
 I1: {
-    nazwa: "I1",
+    nazwa: "wyliczanka",
     obraz: "i1.png",
-    opis: "klitka",
-    tekst: `kalka i lalkak
-    lamka i kitka
+    opis: "wyliczanka",
+    tekst: `kalka i lalka
+    klamka i kitka
     kotka i lotka
     kilim i klitka
     makatka i klatka
