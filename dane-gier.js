@@ -26,7 +26,31 @@ const kartyZapasowe = {
 // Znak w nawiasie to jednocześnie nazwa karty i czytany wyraz.
 // Nazwy plików: małe litery, polskie znaki bez ogonków, np. pajak.webp.
 // Jeśli potrzeba innej nazwy karty lub zapisu, dopisz karta: "nazwa", napis: "wyraz".
+
 const puleGlosek = {
+  /* szablon
+  O: [
+     { wyraz: "[xxxx]", gdzie: "początek" },
+     { wyraz: "[xxxx]", gdzie: "środek" },
+     { wyraz: "[xxxx]", gdzie: "koniec" },
+   ],
+   */
+
+  D: [
+    { wyraz: "[delfin]", gdzie: "początek" },
+    { wyraz: "[deska]", gdzie: "początek" },
+    { wyraz: "[dom]", gdzie: "początek" },
+    { wyraz: "[drabina]", gdzie: "początek" },
+    { wyraz: "[dynia]", gdzie: "początek" },
+    { wyraz: "[dywan]", gdzie: "początek" },
+    { wyraz: "[lody]", gdzie: "środek" },
+    { wyraz: "[medal]", gdzie: "środek" },
+    { wyraz: "[mydło]", gdzie: "środek" },
+    { wyraz: "[poduszka]", gdzie: "środek" },
+    { wyraz: "[pudełko]", gdzie: "środek" },
+    { wyraz: "[woda]", gdzie: "środek" },
+  ],
+  
   K: [
     { wyraz: "[kufer]", gdzie: "początek" },
     { wyraz: "[książka]", gdzie: "początek" },
@@ -36,10 +60,10 @@ const puleGlosek = {
     { wyraz: "[kot]", gdzie: "początek" },
     { wyraz: "[koń]", gdzie: "początek" },
     { wyraz: "[kometa]", gdzie: "początek" },
-     { wyraz: "[tukan]", gdzie: "środek" },
-     { wyraz: "[mleko]", gdzie: "środek" },
-     { wyraz: "[motki]", gdzie: "środek" },
-     { wyraz: "[maki]", gdzie: "środek" },
+    { wyraz: "[tukan]", gdzie: "środek" },
+    { wyraz: "[mleko]", gdzie: "środek" },
+    { wyraz: "[motki]", gdzie: "środek" },
+    { wyraz: "[maki]", gdzie: "środek" },
     { wyraz: "[bajka]", gdzie: "środek" },
     { wyraz: "[cielątko]", gdzie: "środek" },
     { wyraz: "[piosenka]", gdzie: "środek" },
@@ -48,14 +72,10 @@ const puleGlosek = {
     { wyraz: "[pająk]", gdzie: "koniec" },
     { wyraz: "[guzik]", gdzie: "koniec" },
     { wyraz: "[mak]", gdzie: "koniec" },
-   // { wyraz: "[Tomek]", gdzie: "koniec" },
-   // { wyraz: "[szpak]", gdzie: "koniec" },
+
   ],
 
-  // Kolejna literka? Odkomentuj i uzupełnij:
-  // O: [
-  //   { wyraz: "[osa]", gdzie: "początek" },
-  // ],
+//uwaga! wąs  
 };
 
 function nazwaKarty(wyraz) {
