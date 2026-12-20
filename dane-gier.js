@@ -28,15 +28,28 @@ const kartyZapasowe = {
 // Jeśli potrzeba innej nazwy karty lub zapisu, dopisz karta: "nazwa", napis: "wyraz".
 const puleGlosek = {
   K: [
+    { wyraz: "[kufer]", gdzie: "początek" },
+    { wyraz: "[książka]", gdzie: "początek" },
+    { wyraz: "[kilim]", gdzie: "początek" },
+    { wyraz: "[koala]", gdzie: "początek" },
+    { wyraz: "[kangur]", gdzie: "początek" },
     { wyraz: "[kot]", gdzie: "początek" },
     { wyraz: "[koń]", gdzie: "początek" },
     { wyraz: "[kometa]", gdzie: "początek" },
+     { wyraz: "[tukan]", gdzie: "środek" },
+     { wyraz: "[mleko]", gdzie: "środek" },
+     { wyraz: "[motki]", gdzie: "środek" },
+     { wyraz: "[maki]", gdzie: "środek" },
     { wyraz: "[bajka]", gdzie: "środek" },
     { wyraz: "[cielątko]", gdzie: "środek" },
     { wyraz: "[piosenka]", gdzie: "środek" },
     { wyraz: "[rak]", gdzie: "koniec" },
     { wyraz: "[byk]", gdzie: "koniec" },
     { wyraz: "[pająk]", gdzie: "koniec" },
+    { wyraz: "[guzik]", gdzie: "koniec" },
+    { wyraz: "[mak]", gdzie: "koniec" },
+   // { wyraz: "[Tomek]", gdzie: "koniec" },
+   // { wyraz: "[szpak]", gdzie: "koniec" },
   ],
 
   // Kolejna literka? Odkomentuj i uzupełnij:
