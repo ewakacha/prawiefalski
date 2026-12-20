@@ -1,7 +1,7 @@
 // Wspólny magazyn kart dla wszystkich zabaw.
-// Nowe karty: pliki webp w repozytorium prawiefalski-gry, np. kot.webp.
+// Nowe karty: pliki webp w repozytorium prawiefalski_gry, np. kot.webp.
 // Możesz też dopisać adres MP3 w dzwiekiKart (jeśli go nie ma, czyta telefon).
-const magazynKart = "https://raw.githubusercontent.com/ewakacha/prawiefalski-gry/main/";
+const magazynKart = "https://raw.githubusercontent.com/ewakacha/prawiefalski_gry/main/";
 const stareObrazki = "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/";
 
 const dzwiekiKart = {
