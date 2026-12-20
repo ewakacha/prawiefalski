@@ -1,0 +1,60 @@
+// Wspólny magazyn kart dla wszystkich zabaw.
+// Nowe karty: pliki webp w repozytorium prawiefalski-gry, np. kot.webp.
+// Możesz też dopisać adres MP3 w dzwiekiKart (jeśli go nie ma, czyta telefon).
+const magazynKart = "https://raw.githubusercontent.com/ewakacha/prawiefalski-gry/main/";
+const stareObrazki = "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/";
+
+const dzwiekiKart = {
+  // "kot": "https://.../kot.mp3",
+};
+
+// Zapasowe ilustracje na czas urządzania magazynu kart.
+const kartyZapasowe = {
+  "kot": "mobilne/kot.png",
+  "koń": "mobilne/kon.png",
+  "kometa": "mobilne/kometa.png",
+  "bajka": "mobilne/bajka.png",
+  "cielątko": "mobilne/cielatko.png",
+  "piosenka": "mobilne/piosenka.png",
+  "rak": "rak.png",
+  "byk": "mobilne/byk.png",
+  "pająk": "pajak.png",
+};
+
+// GŁOSKI – dopisuj wiersze z dowolnymi kartami.
+// gdzie: "początek", "środek" albo "koniec" (tylko jedna pozycja).
+// Znak w nawiasie to jednocześnie nazwa karty i czytany wyraz.
+// Nazwy plików: małe litery, polskie znaki bez ogonków, np. pajak.webp.
+// Jeśli potrzeba innej nazwy karty lub zapisu, dopisz karta: "nazwa", napis: "wyraz".
+const puleGlosek = {
+  K: [
+    { wyraz: "[kot]", gdzie: "początek" },
+    { wyraz: "[koń]", gdzie: "początek" },
+    { wyraz: "[kometa]", gdzie: "początek" },
+    { wyraz: "[bajka]", gdzie: "środek" },
+    { wyraz: "[cielątko]", gdzie: "środek" },
+    { wyraz: "[piosenka]", gdzie: "środek" },
+    { wyraz: "[rak]", gdzie: "koniec" },
+    { wyraz: "[byk]", gdzie: "koniec" },
+    { wyraz: "[pająk]", gdzie: "koniec" },
+  ],
+
+  // Kolejna literka? Odkomentuj i uzupełnij:
+  // O: [
+  //   { wyraz: "[osa]", gdzie: "początek" },
+  // ],
+};
+
+function nazwaKarty(wyraz) {
+  return String(wyraz).replace(/^\[|\]$/g, "").trim();
+}
+
+function plikKarty(nazwa) {
+  return nazwa.toLocaleLowerCase("pl").replace(/ł/g, "l")
+    .normalize("NFD").replace(/[\u0300-\u036f]/g, "")
+    .replace(/\s+/g, "-") + ".webp";
+}
+
+function pobierzKarte(nazwa) {
+  return magazynKart + encodeURIComponent(plikKarty(nazwa));
+}

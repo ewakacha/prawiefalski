@@ -182,6 +182,14 @@ function uruchom() {
     link.textContent = cw.nazwa;
     $("cwiczenia").append(link);
   }
-  if (!(dane.cwiczenia || []).length) $("cwiczenia").textContent = "Zabawy jeszcze powstają.";
+  if (typeof puleGlosek !== "undefined" && puleGlosek[id]?.length) {
+    const link = document.createElement("a");
+    link.className = "guzik";
+    link.href = "gloski.html?litera=" + encodeURIComponent(id);
+    link.textContent = "Gdzie słyszysz głoskę?";
+    $("cwiczenia").append(link);
+  }
+  if (!$("cwiczenia").children.length) $("cwiczenia").textContent = "Zabawy jeszcze powstają.";
 }
 uruchom();
+

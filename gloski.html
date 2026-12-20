@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f3e7">
+  <title>Gdzie słyszysz głoskę? – prawieFalski</title>
+  <link rel="stylesheet" href="styl-litery.css">
+  <link rel="stylesheet" href="gloski.css">
+  <script src="dane-gier.js" defer></script>
+  <script src="silnik-glosek.js" defer></script>
+</head>
+<body class="gra-gloski">
+  <header class="nawigacja">
+    <a class="guzik domek" href="index.html" aria-label="Strona startowa">⌂</a>
+    <a class="guzik strzalka" id="powrot" href="index.html">‹ Litera</a>
+    <h1 id="litera-gry"></h1>
+    <button class="guzik" id="nowa-runda" aria-label="Nowa runda" title="Nowa runda">↻</button>
+  </header>
+  <main class="piaskownica">
+    <section class="pole-gry" id="pole-gry">
+      <h2 id="pytanie">Gdzie słyszysz głoskę?</h2>
+      <div class="para">
+        <button class="karta" id="karta" aria-label="Posłuchaj słowa">
+          <img id="obraz-karty" alt="">
+          <span class="odsluch" aria-hidden="true">🔊</span>
+        </button>
+        <div class="odpowiedz" id="odpowiedz" aria-live="polite">
+          <span class="blyski" aria-hidden="true"><i>✦</i><i>✧</i><i>✦</i></span>
+          <div id="slowo"></div>
+        </div>
+      </div>
+      <div class="wybor" id="wybor" role="group" aria-label="Miejsce głoski">
+        <button class="guzik pozycja" data-gdzie="początek" aria-label="Na początku"><span class="kropki" aria-hidden="true"><i class="pelna"></i><i></i><i></i></span><span>Początek</span></button>
+        <button class="guzik pozycja" data-gdzie="środek" aria-label="W środku"><span class="kropki" aria-hidden="true"><i></i><i class="pelna"></i><i></i></span><span>Środek</span></button>
+        <button class="guzik pozycja" data-gdzie="koniec" aria-label="Na końcu"><span class="kropki" aria-hidden="true"><i></i><i></i><i class="pelna"></i></span><span>Koniec</span></button>
+      </div>
+      <div class="dol-gry">
+        <p id="komunikat" role="status"></p>
+        <button class="guzik" id="dalej" disabled>Dalej ›</button>
+      </div>
+      <div class="runda" id="runda" aria-label="Postęp rundy"></div>
+    </section>
+    <section class="koniec-gry" id="koniec-gry" hidden>
+      <span class="gwiazda-koncowa" aria-hidden="true">✦</span>
+      <h2 id="koniec-napis">Wszystkie słowa odnalezione!</h2>
+      <button class="guzik" id="jeszcze">Jeszcze raz</button>
+      <a class="guzik" id="wroc" href="index.html">Wróć do literki</a>
+    </section>
+  </main>
+  <audio id="audio-karty" preload="none"></audio>
+</body>
+</html>
