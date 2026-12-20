@@ -36,6 +36,24 @@ const puleGlosek = {
    ],
    */
 
+A: [
+     { wyraz: "[dywan]", gdzie: "środek" },
+   { wyraz: "[kangur]", gdzie: "środek" },
+   { wyraz: "[korale]", gdzie: "środek" },
+   { wyraz: "[mak]", gdzie: "środek" },
+   { wyraz: "[maki]", gdzie: "środek" },
+   { wyraz: "[medal]", gdzie: "środek" },
+   { wyraz: "[pająk]", gdzie: "środek" },
+   { wyraz: "[rak]", gdzie: "środek" },
+   { wyraz: "[woda]", gdzie: "koniec" },
+   { wyraz: "[poduszka]", gdzie: "koniec" },
+  { wyraz: "[piosenka]", gdzie: "koniec" },
+  { wyraz: "[dynia]", gdzie: "koniec" },
+  { wyraz: "[kometa]", gdzie: "koniec" },
+     { wyraz: "[deska]", gdzie: "koniec" },
+   ],
+
+  
   D: [
     { wyraz: "[delfin]", gdzie: "początek" },
     { wyraz: "[deska]", gdzie: "początek" },
