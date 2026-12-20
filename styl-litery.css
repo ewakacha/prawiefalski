@@ -91,7 +91,29 @@ main { overflow-y: auto; min-height: 0; }
   font-weight: 600;
   line-height: 1.65;
 }
-.cwiczenia a { display: block; margin-bottom: 10px; }
+/* Małe kafelki z symbolami – kolejne same przechodzą do nowego rzędu. */
+.cwiczenia {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+.cwiczenia .kafelek-zabawy {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  min-height: 76px;
+  aspect-ratio: 1.25;
+  background: #e6ead6;
+  box-shadow: 0 2px 4px #52663814;
+  padding: 8px;
+}
+.symbol-zabawy { font-size: clamp(30px, 9vw, 45px); line-height: 1.1; }
+.symbol-glosek { font-size: 13px; letter-spacing: 2px; color: var(--oliwka); }
+.brak-zabaw { grid-column: 1 / -1; text-align: center; margin: 0; }
+@media (max-width: 350px) { .cwiczenia { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 
 /* Kolorowe kleksy w tekście, bez konturów. */
 .plamka {

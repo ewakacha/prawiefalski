@@ -14,15 +14,47 @@ function przygotujStrzalke(element, nazwa, znak) {
   }
 }
 
-function panel(guzik, zawartosc, otwarty, zamkniety) {
-  guzik.onclick = () => {
-    const pokaz = zawartosc.hidden;
-    zawartosc.hidden = !pokaz;
-    guzik.textContent = pokaz ? otwarty : zamkniety;
-    guzik.setAttribute("aria-expanded", String(pokaz));
-    if (pokaz) zawartosc.scrollIntoView({ block: "start", behavior: "smooth" });
-    else $("tresc").scrollTo({ top: 0, behavior: "smooth" });
-  };
+// Tekst i zabawy są dwoma osobnymi panelami: otwieramy tylko jeden.
+function panele() {
+  const opcje = [
+    { guzik: $("pokaz-tekst"), zawartosc: $("tekst"), otwarty: "Schowaj tekst", zamkniety: "Pokaż tekst" },
+    { guzik: $("pokaz-cwiczenia"), zawartosc: $("cwiczenia"), otwarty: "Schowaj zabawy", zamkniety: "Zabawy i ćwiczenia ⌄" },
+  ];
+  function ustaw(panel, pokaz) {
+    panel.zawartosc.hidden = !pokaz;
+    panel.guzik.textContent = pokaz ? panel.otwarty : panel.zamkniety;
+    panel.guzik.setAttribute("aria-expanded", String(pokaz));
+  }
+  for (const panel of opcje) {
+    panel.guzik.onclick = () => {
+      const pokaz = panel.zawartosc.hidden;
+      for (const inny of opcje) ustaw(inny, inny === panel && pokaz);
+      if (pokaz) panel.zawartosc.scrollIntoView({ block: "start", behavior: "smooth" });
+      else $("tresc").scrollTo({ top: 0, behavior: "smooth" });
+    };
+  }
+}
+
+// Symbol widoczny dla dziecka, nazwa dla czytnika ekranu i po najechaniu.
+function kafelekZabawy(href, nazwa, symbol, gloski = false) {
+  const link = document.createElement("a");
+  link.className = "guzik kafelek-zabawy";
+  link.href = href;
+  link.setAttribute("aria-label", nazwa);
+  link.title = nazwa;
+  const znak = document.createElement("span");
+  znak.className = "symbol-zabawy";
+  znak.setAttribute("aria-hidden", "true");
+  znak.textContent = symbol;
+  link.append(znak);
+  if (gloski) {
+    const kropki = document.createElement("span");
+    kropki.className = "symbol-glosek";
+    kropki.setAttribute("aria-hidden", "true");
+    kropki.textContent = "● ● ●";
+    link.append(kropki);
+  }
+  $("cwiczenia").append(link);
 }
 
 // Słownik obrazków: można tu dopisywać kolejne znaczniki i ich adresy.
@@ -125,8 +157,7 @@ function uruchom() {
 
 
 
-  panel($("pokaz-tekst"), $("tekst"), "Schowaj tekst", "Pokaż tekst");
-  panel($("pokaz-cwiczenia"), $("cwiczenia"), "Schowaj zabawy", "Zabawy i ćwiczenia ⌄");
+  panele();
 
   // Jeden odtwarzacz. Ponowne dotknięcie zatrzymuje nagranie.
   const audio = $("audio");
@@ -175,21 +206,21 @@ function uruchom() {
     $("motylki").append(link);
   }
 
+  // Własne kafelki można opisać w plansze.js, np.
+  // { nazwa: "Znajdź lotkę", symbol: "🔎", do: "L1" }
   for (const cw of dane.cwiczenia || []) {
-    const link = document.createElement("a");
-    link.className = "guzik";
-    link.href = adres(cw.do);
-    link.textContent = cw.nazwa;
-    $("cwiczenia").append(link);
+    kafelekZabawy(adres(cw.do), cw.nazwa || "Zabawa", cw.symbol || "🧩");
   }
   if (typeof puleGlosek !== "undefined" && puleGlosek[id]?.length) {
-    const link = document.createElement("a");
-    link.className = "guzik";
-    link.href = "gloski.html?litera=" + encodeURIComponent(id);
-    link.textContent = "Gdzie słyszysz głoskę?";
-    $("cwiczenia").append(link);
+    kafelekZabawy("gloski.html?litera=" + encodeURIComponent(id),
+      "Gdzie słyszysz głoskę?", "👂", true);
   }
-  if (!$("cwiczenia").children.length) $("cwiczenia").textContent = "Zabawy jeszcze powstają.";
+  if (!$("cwiczenia").children.length) {
+    const napis = document.createElement("p");
+    napis.className = "brak-zabaw";
+    napis.textContent = "Zabawy jeszcze powstają.";
+    $("cwiczenia").append(napis);
+  }
 }
 uruchom();
 
