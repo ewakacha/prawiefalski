@@ -8,7 +8,8 @@
   let runda = [], numer = 0, trafiono = false, probaAudio = 0;
   let wypowiedz;
   $("litera-gry").textContent = litera + " " + litera.toLocaleLowerCase("pl");
-  $("pytanie").textContent = "Gdzie słyszysz „" + litera.toLocaleLowerCase("pl") + "”?";
+  $("pytanie").setAttribute("aria-label", "Gdzie słyszysz głoskę " + litera.toLocaleLowerCase("pl") + "?");
+  $("szukana-gloska").textContent = litera.toLocaleLowerCase("pl");
   const powrot = "litera.html?litera=" + encodeURIComponent(litera);
   $("powrot").href = $("wroc").href = powrot;
   $("powrot").textContent = "‹ " + litera;
@@ -32,7 +33,7 @@
   function powiedz(tekst, numerProby) {
     if (numerProby !== probaAudio) return;
     if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
-      $("komunikat").textContent = "Brak głosu. Spróbuj w innej przeglądarce.";
+      $("komunikat").textContent = "Ta przeglądarka nie obsługuje głosu. Otwórz zabawę w Chrome lub użyj nagrania MP3.";
       return;
     }
     wypowiedz = new SpeechSynthesisUtterance(tekst);
@@ -40,6 +41,10 @@
     wypowiedz.rate = .82;
     const polski = speechSynthesis.getVoices().find(v => /^pl(?:[-_]|$)/i.test(v.lang));
     if (polski) wypowiedz.voice = polski;
+    if (!polski && speechSynthesis.getVoices().length) {
+      $("komunikat").textContent = "Nie znaleziono polskiego głosu. Sprawdź ustawienia syntezy mowy w telefonie.";
+      return;
+    }
     wypowiedz.onerror = () => {
       if (numerProby === probaAudio) $("komunikat").textContent = "Nie udało się odtworzyć słowa.";
     };
@@ -74,7 +79,7 @@
     trafiono = false;
     const w = runda[numer], nazwa = w.karta || nazwaKarty(w.wyraz);
     const img = $("obraz-karty");
-    $("karta").classList.remove("zapasowa");
+    $("karta").classList.remove("zapasowa", "ponow");
     img.alt = "";
     img.onerror = () => {
       img.onerror = null;
@@ -90,7 +95,8 @@
     $("komunikat").textContent = "";
     $("dalej").disabled = true;
     $("dalej").classList.remove("gotowy");
-    $("dalej").textContent = numer === runda.length - 1 ? "Zakończ ›" : "Dalej ›";
+    $("dalej").textContent = numer === runda.length - 1 ? "✓" : "›";
+    $("dalej").setAttribute("aria-label", numer === runda.length - 1 ? "Zakończ" : "Dalej");
     pozycje.forEach(b => { b.disabled = false; b.classList.remove("trafiona"); });
     pokazPostep();
   }
@@ -111,7 +117,10 @@
     if (trafiono || !runda[numer]) return;
     const w = runda[numer];
     if (b.dataset.gdzie !== w.gdzie) {
-      $("komunikat").textContent = "Posłuchaj jeszcze raz.";
+      $("komunikat").textContent = "";
+      $("karta").classList.remove("ponow");
+      void $("karta").offsetWidth;
+      $("karta").classList.add("ponow");
       odsluchaj();
       return;
     }
@@ -133,6 +142,7 @@
       $("pole-gry").hidden = true;
       $("koniec-gry").hidden = false;
       $("koniec-napis").textContent = "Wszystkie słowa odnalezione!";
+      $("koniec-napis").classList.add("tylko-czytnik");
       $("jeszcze").hidden = false;
       $("jeszcze").focus();
     } else {
@@ -149,6 +159,7 @@
     $("koniec-gry").hidden = !!runda.length;
     if (!runda.length) {
       $("koniec-napis").textContent = "Tu jeszcze nie ma kart.";
+      $("koniec-napis").classList.remove("tylko-czytnik");
       $("jeszcze").hidden = true;
       return;
     }

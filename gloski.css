@@ -45,3 +45,17 @@
   .dol-gry { min-height: 44px; }
 }
 @media (prefers-reduced-motion: reduce) { .odpowiedz.trafiona .blyski { animation: none; } }
+
+/* Dziecko odczytuje symbole, nie polecenia. */
+.pole-gry .pytanie-sluchowe { display: flex; justify-content: center; align-items: center; gap: .45em; font-weight: 700; font-size: clamp(32px, 8vw, 45px); line-height: 1.15; }
+.ucho { font-size: .95em; color: var(--oliwka); }
+.pozycja { align-content: center; min-height: 58px; }
+.kropki { gap: clamp(5px, 1.6vw, 9px); }
+.kropki i { width: clamp(15px,4.7vw,23px); }
+#dalej { min-width: 62px; font-size: 30px; padding: 2px 12px; line-height: 1.2; }
+.koniec-gry .guzik { min-width: 66px; font-size: 30px; }
+.tylko-czytnik { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+.karta.ponow { animation: nasluch .5s ease-out 2; }
+@keyframes nasluch { 50% { box-shadow: 0 0 0 4px #a7b48b99; } }
+@media (prefers-reduced-motion: reduce) { .karta.ponow { animation: none; outline: 2px solid #a7b48b; } }
+@media (max-height:430px) and (orientation:landscape) { .pole-gry .pytanie-sluchowe { font-size: 28px; } .pozycja { min-height: 44px; } }
