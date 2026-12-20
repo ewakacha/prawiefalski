@@ -540,7 +540,7 @@ Ta Lotka to modelka!`,
 
     // Motylki położone na ilustracji w procentach od lewej 
     motylki: [
-     { x: 80, y: 30, do: "I1", opis: "wyliczanka" },
+    // { x: 60, y: 70, do: "I1", opis: "xxxxxxx" },
     ],
 
     // Ćwiczeń można dopisywać dowolnie dużo.
