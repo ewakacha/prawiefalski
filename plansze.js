@@ -283,7 +283,7 @@ K: {
     motylki: [
              { x: 40, y: 50, do: "K1", opis: "kula" },
              { x: 12, y: 32, do: "K2", opis: "koty" },
-             { x: 8, y: 90, do: "K3", opis: "mak" },
+             { x: 9, y: 68, do: "K3", opis: "mak" },
         
     ],
 
