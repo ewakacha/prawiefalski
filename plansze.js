@@ -281,9 +281,9 @@ K: {
 
     // Motylki położone na ilustracji w procentach od lewej i góry.
     motylki: [
-             { x: 30, y: 50, do: "K1", opis: "kula" },
-             { x: 80, y: 30, do: "K2", opis: "koty" },
-             { x: 50, y: 10, do: "K3", opis: "mak" },
+             { x: 60, y: 45, do: "K1", opis: "kula" },
+             { x: 28, y: 26, do: "K2", opis: "koty" },
+             { x: 80, y: 40, do: "K3", opis: "mak" },
         
     ],
 
