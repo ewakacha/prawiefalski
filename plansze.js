@@ -567,7 +567,7 @@ i lody dla mamy!
 A dla Edyty?
 Motyle!
 Tam 2, tam 5, tam 3!
-Ile motyli!
+O, ile motyli!
 Ile?`,
     czytanka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/Y_startowa_BOOK.mp3", 
     piosenka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/Y_startowa_PIOS.mp3", 
