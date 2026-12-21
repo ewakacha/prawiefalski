@@ -569,8 +569,8 @@ Motyle!
 Tam 2, tam 5, tam 3!
 O, ile motyli!
 Ile?`,
-    czytanka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/Y_startowa_BOOK.mp3", 
-    piosenka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/Y_startowa_PIOS.mp3", 
+    czytanka: "Y_startowa_BOOK.mp3", 
+    piosenka: "Y_startowa_PIOS.mp3", 
 
     // Motylki położone na ilustracji w procentach od lewej 
     motylki: [
