@@ -550,7 +550,38 @@ Ta Lotka to modelka!`,
   },
 
 
+Y: {
+    nazwa: "Y y",
+    obraz: "y.png",
+    opis: "piknik",
+    tekst: `Mamy daktyle?
+Tak, mamy!
+Daktyl dla Tymka
+i daktyl dla lamy!
 
+A lody mamy?
+Tak, mamy!
+Lody dla taty
+i lody dla mamy!
+
+A dla Edyty?
+Motyle!
+Tam 2, tam 5, tam 3!
+Ile motyli!
+Ile?`,
+    czytanka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/D_startowa_BOOK.mp3", 
+    piosenka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/D_startowa_PIOS.mp3", 
+
+    // Motylki położone na ilustracji w procentach od lewej 
+    motylki: [
+    // { x: 60, y: 70, do: "I1", opis: "xxxxxxx" },
+    ],
+
+    // Ćwiczeń można dopisywać dowolnie dużo.
+    cwiczenia: [
+      // { nazwa: "Znajdź lotkę", do: "L1" },
+    ]
+  },
 
 
 
