@@ -13,7 +13,7 @@
   const powrot = "litera.html?litera=" + encodeURIComponent(litera);
   $("powrot").href = $("wroc").href = powrot;
   $("powrot").textContent = "‹ " + litera;
-  $("wroc").textContent = "← " + litera;
+  $("wroc").setAttribute("aria-label", "Wróć do literki " + litera);
 
   function losuj(lista) {
     const kopia = [...new Map(lista.map(w => [nazwaKarty(w.wyraz), w])).values()];
@@ -144,8 +144,8 @@
       $("koniec-gry").hidden = false;
       $("koniec-napis").textContent = "Wszystkie słowa odnalezione!";
       $("koniec-napis").classList.add("tylko-czytnik");
-      $("jeszcze").hidden = false;
-      $("jeszcze").focus();
+      document.body.classList.add("zakonczona");
+      $("wroc").focus({preventScroll: true});
     } else {
       pokazKarte();
       $("karta").focus({preventScroll: true});
@@ -156,12 +156,14 @@
     zatrzymaj();
     runda = losuj(pula);
     numer = 0;
+    document.body.classList.toggle("zakonczona", !runda.length);
+    $("koniec-gry").classList.toggle("brak-kart", !runda.length);
     $("pole-gry").hidden = !runda.length;
     $("koniec-gry").hidden = !!runda.length;
     if (!runda.length) {
       $("koniec-napis").textContent = "Tu jeszcze nie ma kart.";
       $("koniec-napis").classList.remove("tylko-czytnik");
-      $("jeszcze").hidden = true;
+      $("wroc").focus({preventScroll: true});
       return;
     }
     pokazKarte();
@@ -169,7 +171,6 @@
 
   $("karta").addEventListener("click", odsluchaj);
   $("dalej").addEventListener("click", kolejna);
-  $("jeszcze").addEventListener("click", zacznij);
   $("nowa-runda").addEventListener("click", zacznij);
   pozycje.forEach(b => b.addEventListener("click", () => wybierz(b)));
   window.addEventListener("pagehide", zatrzymaj);
