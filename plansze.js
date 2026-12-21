@@ -569,8 +569,8 @@ Motyle!
 Tam 2, tam 5, tam 3!
 Ile motyli!
 Ile?`,
-    czytanka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/D_startowa_BOOK.mp3", 
-    piosenka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/D_startowa_PIOS.mp3", 
+    czytanka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/Y_startowa_BOOK.mp3", 
+    piosenka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/Y_startowa_PIOS.mp3", 
 
     // Motylki położone na ilustracji w procentach od lewej 
     motylki: [
@@ -584,10 +584,355 @@ Ile?`,
   },
 
 
+/*
+B: {
+    nazwa: "B b",
+    obraz: "b.png",
+    opis: "xxxxx",
+    tekst: `Tekst w przygotowaniu.`,
+    czytanka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/X_startowa_BOOK.mp3", 
+    piosenka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/X_startowa_PIOS.mp3", 
+
+    // Motylki położone na ilustracji w procentach od lewej 
+    motylki: [
+    // { x: 60, y: 70, do: "I1", opis: "xxxxxxx" },
+    ],
+
+    // Ćwiczeń można dopisywać dowolnie dużo.
+    cwiczenia: [
+      // { nazwa: "Znajdź lotkę", do: "L1" },
+    ]
+  },
+*/
+
+/*
+B: {
+    nazwa: "B b",
+    obraz: "b.png",
+    opis: "xxxxx",
+    tekst: `Tekst w przygotowaniu.`,
+    czytanka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/X_startowa_BOOK.mp3", 
+    piosenka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/X_startowa_PIOS.mp3", 
+
+    // Motylki położone na ilustracji w procentach od lewej 
+    motylki: [
+    // { x: 60, y: 70, do: "I1", opis: "xxxxxxx" },
+    ],
+
+    // Ćwiczeń można dopisywać dowolnie dużo.
+    cwiczenia: [
+      // { nazwa: "Znajdź lotkę", do: "L1" },
+    ]
+  },
+*/
 
 
+    /*
+B: {
+    nazwa: "B b",
+    obraz: "b.png",
+    opis: "xxxxx",
+    tekst: `Tekst w przygotowaniu.`,
+    czytanka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/X_startowa_BOOK.mp3", 
+    piosenka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/X_startowa_PIOS.mp3", 
+
+    // Motylki położone na ilustracji w procentach od lewej 
+    motylki: [
+    // { x: 60, y: 70, do: "I1", opis: "xxxxxxx" },
+    ],
+
+    // Ćwiczeń można dopisywać dowolnie dużo.
+    cwiczenia: [
+      // { nazwa: "Znajdź lotkę", do: "L1" },
+    ]
+  },
+*/
+
+    /*
+B: {
+    nazwa: "B b",
+    obraz: "b.png",
+    opis: "xxxxx",
+    tekst: `Tekst w przygotowaniu.`,
+    czytanka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/X_startowa_BOOK.mp3", 
+    piosenka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/X_startowa_PIOS.mp3", 
+
+    // Motylki położone na ilustracji w procentach od lewej 
+    motylki: [
+    // { x: 60, y: 70, do: "I1", opis: "xxxxxxx" },
+    ],
+
+    // Ćwiczeń można dopisywać dowolnie dużo.
+    cwiczenia: [
+      // { nazwa: "Znajdź lotkę", do: "L1" },
+    ]
+  },
+*/
 
 
+    /*
+B: {
+    nazwa: "B b",
+    obraz: "b.png",
+    opis: "xxxxx",
+    tekst: `Tekst w przygotowaniu.`,
+    czytanka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/X_startowa_BOOK.mp3", 
+    piosenka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/X_startowa_PIOS.mp3", 
+
+    // Motylki położone na ilustracji w procentach od lewej 
+    motylki: [
+    // { x: 60, y: 70, do: "I1", opis: "xxxxxxx" },
+    ],
+
+    // Ćwiczeń można dopisywać dowolnie dużo.
+    cwiczenia: [
+      // { nazwa: "Znajdź lotkę", do: "L1" },
+    ]
+  },
+*/
+
+
+    /*
+B: {
+    nazwa: "B b",
+    obraz: "b.png",
+    opis: "xxxxx",
+    tekst: `Tekst w przygotowaniu.`,
+    czytanka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/X_startowa_BOOK.mp3", 
+    piosenka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/X_startowa_PIOS.mp3", 
+
+    // Motylki położone na ilustracji w procentach od lewej 
+    motylki: [
+    // { x: 60, y: 70, do: "I1", opis: "xxxxxxx" },
+    ],
+
+    // Ćwiczeń można dopisywać dowolnie dużo.
+    cwiczenia: [
+      // { nazwa: "Znajdź lotkę", do: "L1" },
+    ]
+  },
+*/
+
+
+    /*
+B: {
+    nazwa: "B b",
+    obraz: "b.png",
+    opis: "xxxxx",
+    tekst: `Tekst w przygotowaniu.`,
+    czytanka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/X_startowa_BOOK.mp3", 
+    piosenka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/X_startowa_PIOS.mp3", 
+
+    // Motylki położone na ilustracji w procentach od lewej 
+    motylki: [
+    // { x: 60, y: 70, do: "I1", opis: "xxxxxxx" },
+    ],
+
+    // Ćwiczeń można dopisywać dowolnie dużo.
+    cwiczenia: [
+      // { nazwa: "Znajdź lotkę", do: "L1" },
+    ]
+  },
+*/
+
+    /*
+B: {
+    nazwa: "B b",
+    obraz: "b.png",
+    opis: "xxxxx",
+    tekst: `Tekst w przygotowaniu.`,
+    czytanka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/X_startowa_BOOK.mp3", 
+    piosenka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/X_startowa_PIOS.mp3", 
+
+    // Motylki położone na ilustracji w procentach od lewej 
+    motylki: [
+    // { x: 60, y: 70, do: "I1", opis: "xxxxxxx" },
+    ],
+
+    // Ćwiczeń można dopisywać dowolnie dużo.
+    cwiczenia: [
+      // { nazwa: "Znajdź lotkę", do: "L1" },
+    ]
+  },
+*/
+
+
+    /*
+B: {
+    nazwa: "B b",
+    obraz: "b.png",
+    opis: "xxxxx",
+    tekst: `Tekst w przygotowaniu.`,
+    czytanka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/X_startowa_BOOK.mp3", 
+    piosenka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/X_startowa_PIOS.mp3", 
+
+    // Motylki położone na ilustracji w procentach od lewej 
+    motylki: [
+    // { x: 60, y: 70, do: "I1", opis: "xxxxxxx" },
+    ],
+
+    // Ćwiczeń można dopisywać dowolnie dużo.
+    cwiczenia: [
+      // { nazwa: "Znajdź lotkę", do: "L1" },
+    ]
+  },
+*/
+
+
+    /*
+B: {
+    nazwa: "B b",
+    obraz: "b.png",
+    opis: "xxxxx",
+    tekst: `Tekst w przygotowaniu.`,
+    czytanka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/X_startowa_BOOK.mp3", 
+    piosenka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/X_startowa_PIOS.mp3", 
+
+    // Motylki położone na ilustracji w procentach od lewej 
+    motylki: [
+    // { x: 60, y: 70, do: "I1", opis: "xxxxxxx" },
+    ],
+
+    // Ćwiczeń można dopisywać dowolnie dużo.
+    cwiczenia: [
+      // { nazwa: "Znajdź lotkę", do: "L1" },
+    ]
+  },
+*/
+
+
+    /*
+B: {
+    nazwa: "B b",
+    obraz: "b.png",
+    opis: "xxxxx",
+    tekst: `Tekst w przygotowaniu.`,
+    czytanka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/X_startowa_BOOK.mp3", 
+    piosenka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/X_startowa_PIOS.mp3", 
+
+    // Motylki położone na ilustracji w procentach od lewej 
+    motylki: [
+    // { x: 60, y: 70, do: "I1", opis: "xxxxxxx" },
+    ],
+
+    // Ćwiczeń można dopisywać dowolnie dużo.
+    cwiczenia: [
+      // { nazwa: "Znajdź lotkę", do: "L1" },
+    ]
+  },
+*/
+
+    /*
+B: {
+    nazwa: "B b",
+    obraz: "b.png",
+    opis: "xxxxx",
+    tekst: `Tekst w przygotowaniu.`,
+    czytanka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/X_startowa_BOOK.mp3", 
+    piosenka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/X_startowa_PIOS.mp3", 
+
+    // Motylki położone na ilustracji w procentach od lewej 
+    motylki: [
+    // { x: 60, y: 70, do: "I1", opis: "xxxxxxx" },
+    ],
+
+    // Ćwiczeń można dopisywać dowolnie dużo.
+    cwiczenia: [
+      // { nazwa: "Znajdź lotkę", do: "L1" },
+    ]
+  },
+*/
+
+    /*
+B: {
+    nazwa: "B b",
+    obraz: "b.png",
+    opis: "xxxxx",
+    tekst: `Tekst w przygotowaniu.`,
+    czytanka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/X_startowa_BOOK.mp3", 
+    piosenka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/X_startowa_PIOS.mp3", 
+
+    // Motylki położone na ilustracji w procentach od lewej 
+    motylki: [
+    // { x: 60, y: 70, do: "I1", opis: "xxxxxxx" },
+    ],
+
+    // Ćwiczeń można dopisywać dowolnie dużo.
+    cwiczenia: [
+      // { nazwa: "Znajdź lotkę", do: "L1" },
+    ]
+  },
+*/
+
+
+    /*
+B: {
+    nazwa: "B b",
+    obraz: "b.png",
+    opis: "xxxxx",
+    tekst: `Tekst w przygotowaniu.`,
+    czytanka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/X_startowa_BOOK.mp3", 
+    piosenka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/X_startowa_PIOS.mp3", 
+
+    // Motylki położone na ilustracji w procentach od lewej 
+    motylki: [
+    // { x: 60, y: 70, do: "I1", opis: "xxxxxxx" },
+    ],
+
+    // Ćwiczeń można dopisywać dowolnie dużo.
+    cwiczenia: [
+      // { nazwa: "Znajdź lotkę", do: "L1" },
+    ]
+  },
+*/
+
+
+    /*
+B: {
+    nazwa: "B b",
+    obraz: "b.png",
+    opis: "xxxxx",
+    tekst: `Tekst w przygotowaniu.`,
+    czytanka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/X_startowa_BOOK.mp3", 
+    piosenka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/X_startowa_PIOS.mp3", 
+
+    // Motylki położone na ilustracji w procentach od lewej 
+    motylki: [
+    // { x: 60, y: 70, do: "I1", opis: "xxxxxxx" },
+    ],
+
+    // Ćwiczeń można dopisywać dowolnie dużo.
+    cwiczenia: [
+      // { nazwa: "Znajdź lotkę", do: "L1" },
+    ]
+  },
+*/
+
+
+    /*
+B: {
+    nazwa: "B b",
+    obraz: "b.png",
+    opis: "xxxxx",
+    tekst: `Tekst w przygotowaniu.`,
+    czytanka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/X_startowa_BOOK.mp3", 
+    piosenka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/X_startowa_PIOS.mp3", 
+
+    // Motylki położone na ilustracji w procentach od lewej 
+    motylki: [
+    // { x: 60, y: 70, do: "I1", opis: "xxxxxxx" },
+    ],
+
+    // Ćwiczeń można dopisywać dowolnie dużo.
+    cwiczenia: [
+      // { nazwa: "Znajdź lotkę", do: "L1" },
+    ]
+  },
+*/
+
+
+    
+    
 
 
 
