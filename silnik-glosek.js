@@ -13,6 +13,7 @@
   const powrot = "litera.html?litera=" + encodeURIComponent(litera);
   $("powrot").href = $("wroc").href = powrot;
   $("powrot").textContent = "‹ " + litera;
+  $("wroc").textContent = "← " + litera;
 
   function losuj(lista) {
     const kopia = [...new Map(lista.map(w => [nazwaKarty(w.wyraz), w])).values()];

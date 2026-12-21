@@ -42,10 +42,12 @@ function kafelekZabawy(href, nazwa, symbol, gloski = false) {
   link.href = href;
   link.setAttribute("aria-label", nazwa);
   link.title = nazwa;
-  const znak = document.createElement("span");
+  const obrazek = gloski ? "symbol-sluchanie.webp" : (symbol && /\.(?:png|webp|jpg|svg)$/i.test(symbol) ? symbol : null);
+  const znak = document.createElement(obrazek ? "img" : "span");
   znak.className = "symbol-zabawy";
   znak.setAttribute("aria-hidden", "true");
-  znak.textContent = symbol;
+  if (obrazek) { znak.src = obrazek; znak.alt = ""; }
+  else znak.textContent = symbol || "◇";
   link.append(znak);
   if (gloski) {
     const kropki = document.createElement("span");
@@ -211,13 +213,13 @@ function uruchom() {
   }
 
   // Własne kafelki można opisać w plansze.js, np.
-  // { nazwa: "Znajdź lotkę", symbol: "🔎", do: "L1" }
+  // { nazwa: "Znajdź lotkę", symbol: "symbol-szukanie.webp", do: "L1" }
   for (const cw of dane.cwiczenia || []) {
-    kafelekZabawy(adres(cw.do), cw.nazwa || "Zabawa", cw.symbol || "🧩");
+    kafelekZabawy(adres(cw.do), cw.nazwa || "Zabawa", cw.symbol || "◇");
   }
   if (typeof puleGlosek !== "undefined" && puleGlosek[id]?.length) {
     kafelekZabawy("gloski.html?litera=" + encodeURIComponent(id),
-      "Gdzie słyszysz głoskę?", "👂", true);
+      "Gdzie słyszysz głoskę?", "symbol-sluchanie.webp", true);
   }
   if (!$("cwiczenia").children.length) {
     const napis = document.createElement("p");

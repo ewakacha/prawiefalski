@@ -19,7 +19,7 @@
   </header>
   <main class="piaskownica">
     <section class="pole-gry" id="pole-gry">
-      <h2 id="pytanie" class="pytanie-sluchowe" aria-label="Gdzie słyszysz głoskę?"><span class="ucho" aria-hidden="true">👂</span><span id="szukana-gloska" aria-hidden="true"></span></h2>
+      <h2 id="pytanie" class="pytanie-sluchowe" aria-label="Gdzie słyszysz głoskę?"><img class="ucho" src="symbol-sluchanie.webp" alt=""><span id="szukana-gloska" aria-hidden="true"></span></h2>
       <div class="para">
         <button class="karta" id="karta" aria-label="Posłuchaj słowa">
           <img id="obraz-karty" alt="">
@@ -42,10 +42,12 @@
       <div class="runda" id="runda" aria-label="Postęp rundy"></div>
     </section>
     <section class="koniec-gry" id="koniec-gry" hidden>
-      <span class="gwiazda-koncowa" aria-hidden="true">✦</span>
+      <img class="ilustracja-koncowa" src="koniec-zabawy.webp" alt="">
       <h2 id="koniec-napis" class="tylko-czytnik">Wszystkie słowa odnalezione!</h2>
-      <button class="guzik" id="jeszcze" aria-label="Jeszcze raz" title="Jeszcze raz">↻</button>
-      <a class="guzik" id="wroc" href="index.html" aria-label="Wróć do literki">‹</a>
+      <div class="powroty-gry">
+        <a class="guzik" id="wroc" href="index.html" aria-label="Wróć do literki" title="Wróć do literki">←</a>
+        <button class="guzik" id="jeszcze" aria-label="Jeszcze raz" title="Jeszcze raz">↻</button>
+      </div>
     </section>
   </main>
   <audio id="audio-karty" preload="none"></audio>

@@ -59,3 +59,15 @@
 @keyframes nasluch { 50% { box-shadow: 0 0 0 4px #a7b48b99; } }
 @media (prefers-reduced-motion: reduce) { .karta.ponow { animation: none; outline: 2px solid #a7b48b; } }
 @media (max-height:430px) and (orientation:landscape) { .pole-gry .pytanie-sluchowe { font-size: 28px; } .pozycja { min-height: 44px; } }
+
+/* Mały odpoczynek na końcu rundy. Bez punktów i nagród. */
+.pole-gry .ucho { width: clamp(42px, 12vw, 58px); height: clamp(42px, 12vw, 58px); object-fit: contain; }
+.koniec-gry { gap: clamp(14px, 3vh, 24px); }
+.ilustracja-koncowa { display: block; width: min(100%, 300px, calc(100dvh - 180px)); aspect-ratio: 1; object-fit: contain; border-radius: 22px; }
+.powroty-gry { display: flex; justify-content: center; gap: 12px; width: min(100%, 300px); }
+.powroty-gry .guzik { flex: 1; display: grid; place-items: center; min-height: 60px; background: #e6ead6; border: 1px solid var(--ramka); border-radius: 15px; font-size: 34px; font-weight: 700; box-shadow: 0 2px 6px #52663814; }
+@media (max-height:430px) and (orientation:landscape) {
+  .pole-gry .ucho { width: 36px; height: 36px; }
+  .ilustracja-koncowa { width: min(180px, calc(100dvh - 130px)); }
+  .powroty-gry .guzik { min-height: 44px; }
+}
