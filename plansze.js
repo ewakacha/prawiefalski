@@ -596,7 +596,7 @@ Nie, to dom!
 Dym nad kominem,
 nad nim - antena
 neon nad oknem ...
-A [drzwi]?
+A [drzwi] ?
 Nie ma...!.`,
     czytanka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/N_startowa_BOOK.mp3", 
     piosenka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/N_startowa_PIOS.mp3", 
