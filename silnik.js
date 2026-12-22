@@ -17,6 +17,7 @@ const strony = {
   D: "litera.html?litera=D",
   Y: "litera.html?litera=Y",
   N: "litera.html?litera=N",
+  B: "litera.html?litera=B",
 };
 
 const proba = document.getElementById("proba");
