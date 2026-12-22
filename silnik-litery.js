@@ -61,6 +61,7 @@ function kafelekZabawy(href, nazwa, symbol, gloski = false) {
 
 // Słownik obrazków: można tu dopisywać kolejne znaczniki i ich adresy.
 const obrazkiCzytanki = {
+  "drzwi": "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/mobilne/drzwi.png",
   "samolot": "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/mobilne/samolot.png",
   "auto": "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/mobilne/auto.png",
   "statek": "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/mobilne/statek.png",
