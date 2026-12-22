@@ -621,21 +621,21 @@ B: {
     tekst: `Komoda Bolka ma blokady. 
 A Bolek ma tam bilety na balet! 
 
-klik – klik – klik – tadam ! 
+klik – klik – klik – tadam! 
 I Bolek ma bidon. 
 To nie ten kod! 
 
-klik – klik – klik – tadam ! 
+klik – klik – klik – tadam! 
 I Bolek ma bilon. 
 To nie ten kod! 
 
-klik – klik – klik – tadam ! 
+klik – klik – klik – tadam! 
 I Bolek ma balon! 
 To nie ten kod! 
 
 – Bidon, bilon, balon mam, 
-a bilety?  Nadal tam! 
-Kto ma kody do komody?.`,
+a bilety? Nadal tam! 
+Kto ma kody do komody?`,
     czytanka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/B_startowa_BOOK.mp3", 
     piosenka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/B_startowa_PIOS.mp3", 
 
