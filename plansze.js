@@ -585,13 +585,13 @@ Ile?`,
 
 
 /*
-B: {
-    nazwa: "B b",
-    obraz: "b.png",
-    opis: "xxxxx",
+N: {
+    nazwa: "Nn ",
+    obraz: "n.png",
+    opis: "klon",
     tekst: `Tekst w przygotowaniu.`,
-    czytanka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/X_startowa_BOOK.mp3", 
-    piosenka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/X_startowa_PIOS.mp3", 
+    czytanka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/N_startowa_BOOK.mp3", 
+    piosenka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/N_startowa_PIOS.mp3", 
 
     // Motylki położone na ilustracji w procentach od lewej 
     motylki: [
@@ -603,7 +603,7 @@ B: {
       // { nazwa: "Znajdź lotkę", do: "L1" },
     ]
   },
-*/
+
 
 /*
 B: {
