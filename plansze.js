@@ -589,7 +589,15 @@ N: {
     nazwa: "N n ",
     obraz: "n.png",
     opis: "klon",
-    tekst: `Tekst w przygotowaniu.`,
+    tekst: `Oto Antek, a to klon.
+Na nim domek?
+Nie, to dom!
+
+Dym nad kominem,
+nad nim - antena
+neon nad oknem ...
+A [drzwi]?
+Nie ma...!.`,
     czytanka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/N_startowa_BOOK.mp3", 
     piosenka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/N_startowa_PIOS.mp3", 
 
