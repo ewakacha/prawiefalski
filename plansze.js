@@ -584,9 +584,9 @@ Ile?`,
   },
 
 
-/*
+
 N: {
-    nazwa: "Nn ",
+    nazwa: "N n ",
     obraz: "n.png",
     opis: "klon",
     tekst: `Tekst w przygotowaniu.`,
