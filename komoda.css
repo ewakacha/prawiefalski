@@ -1,0 +1,128 @@
+/* Osobny wygląd komody; nie zmienia żadnych innych przycisków. */
+.komoda-mysz {
+  border: 0;
+  background: transparent;
+  padding: 0;
+}
+.komoda-zamek {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  pointer-events: auto;
+  min-width: 44px;
+  min-height: 44px;
+  width: 14%;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: #69441c;
+  font: bold clamp(14px, 4vw, 22px)/1 Arial, sans-serif;
+  letter-spacing: 3px;
+  cursor: pointer;
+  text-shadow: 0 1px #fff3ad;
+}
+.komoda-zamek.komoda-odkryty {
+  color: #fff3ad;
+  text-shadow: 0 1px 3px #69441c, 0 0 8px #fff3ad;
+}
+.komoda-zamek:focus-visible { outline: 2px solid #fff3ad; }
+.komoda-karteczka {
+  position: absolute;
+  right: 8%;
+  top: 57%;
+  padding: 6px 12px;
+  background: #fff0c8;
+  color: #69441c;
+  border: 1px solid #c9a56c;
+  border-radius: 5px;
+  box-shadow: 0 2px 6px #0003;
+  font: bold clamp(20px, 6vw, 30px)/1.2 Arial, sans-serif;
+  transform: rotate(-4deg);
+}
+.komoda-okno {
+  width: min(90vw, 320px);
+  max-height: 90dvh;
+  overflow: auto;
+  background: #f7f3e7;
+  color: #526638;
+  border: 1px solid #a7b48b;
+  border-radius: 18px;
+  padding: 12px 16px 20px;
+  box-shadow: 0 8px 30px #38260744;
+}
+.komoda-okno::backdrop { background: #342b1a66; }
+.komoda-zamknij {
+  display: block;
+  margin-left: auto;
+  padding: 0;
+  width: 44px;
+  height: 44px;
+  font-size: 30px;
+  line-height: 1;
+}
+.komoda-kod {
+  width: fit-content;
+  margin: 0 auto 10px;
+  padding: 6px 14px;
+  background: #fff0c8;
+  color: #69441c;
+  border: 1px solid #c9a56c;
+  border-radius: 5px;
+  font-size: 26px;
+  font-weight: bold;
+}
+.komoda-wpis {
+  margin: 8px 0 12px;
+  min-height: 50px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #a7b48b;
+  border-radius: 10px;
+  background: #fffaf0;
+  font-size: 32px;
+  font-weight: bold;
+  white-space: pre;
+  font-variant-numeric: tabular-nums;
+}
+.komoda-pomylka { opacity: .5; }
+.komoda-klawisze {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 7px;
+}
+.komoda-klawisze button {
+  min-height: 48px;
+  font-size: 26px;
+  background: #e6ead6;
+}
+.komoda-klawisze button:nth-child(10) { grid-column: 2; }
+.komoda-klawisze button:active { background: #d3ddbc; }
+.komoda-wygrana { text-align: center; padding: 6px 0 16px; }
+.komoda-blysk {
+  display: inline-block;
+  color: #d0a247;
+  font-size: 36px;
+  animation: komoda-blysk .8s ease-out both;
+}
+.komoda-bilety { padding: 8px 12px; }
+.komoda-bilet {
+  width: 86%;
+  margin: 0 auto;
+  padding: 12px 8px;
+  color: #74532b;
+  border: 3px double #b69855;
+  border-radius: 9px;
+  background: #ffebba;
+  box-shadow: 0 3px 6px #0002;
+  font: bold 24px/1.2 Georgia, serif;
+  letter-spacing: 3px;
+  transform: rotate(-7deg);
+}
+.komoda-bilet:nth-child(2) { transform: rotate(7deg); margin-top: -6px; background: #f7ddc1; }
+.komoda-bilet span { display: block; font-size: 26px; }
+@keyframes komoda-blysk {
+  from { opacity: 0; transform: scale(.5); }
+  to { opacity: 1; transform: scale(1); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .komoda-blysk { animation: none; }
+}
