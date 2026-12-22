@@ -1,5 +1,5 @@
 // Tutaj mieszkają dane wszystkich literek i ich podplansz.
-const kolejnosc = ["O","T","A","M","K","L","I","E","D","Y","N","U","B"];
+const kolejnosc = ["O","T","A","M","K","L","I","E","D","Y","N","B","U"];
 
 const plansze = {
 
