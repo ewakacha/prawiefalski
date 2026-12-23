@@ -434,7 +434,8 @@ O! Ta lama ma kakao!`,
     // Motylki położone na ilustracji w procentach od lewej i góry.
     motylki: [
       { x: 80, y: 30, do: "L1", opis: "latawce" },
-      { x: 20, y: 60, do: "L2", opis: "las" },
+      { x: 40, y: 50, do: "L2", opis: "las" },
+      { x: 20, y: 40, do: "L3", opis: "lemury" },
     ],
 
     // Ćwiczeń można dopisywać dowolnie dużo.
@@ -520,6 +521,46 @@ a co piszczy w leśnej trawie?`,
     ]
   },
 
+
+L3: {
+    nazwa: "lemury",
+    obraz: "l3.png",
+    opis: "lemury",
+    tekst: `Niektóre lemury
+lubią konfitury.
+
+Te najmniejsze i figlarne
+smażą je z porzeczki czarnej.
+
+A lemury bardzo duże
+wybierają dziką różę.
+ 
+Sędziwe i całkiem siwe
+robią powidła ze śliwek.
+
+Gdy przypadkiem się ogolą -
+marmoladę z malin wolą.
+
+Lemur, który kocha tańczyć,
+dżem przyrządza z pomarańczy.
+
+A ty, gdybyś był lemurem,
+jaką jadłbyś konfiturę?`,
+    czytanka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/L_czytanka_lemury.mp3", 
+    piosenka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/L_piosenka_lemury.mp3", 
+
+    // Motylki położone na ilustracji w procentach od lewej i góry.
+    motylki: [
+      //{ x: 80, y: 30, do: "L1", opis: "latawce" },
+    ],
+
+    // Ćwiczeń można dopisywać dowolnie dużo.
+    cwiczenia: [
+      // { nazwa: "Znajdź lotkę", do: "L1" },
+    ]
+  },
+
+    
     
 E: {
     nazwa: "E e",
