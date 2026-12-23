@@ -26,6 +26,7 @@ O: {
     motylki: [
      { x: 80, y: 30, do: "O1", opis: "zero" },
      { x: 55, y: 58, do: "O2", opis: "osa lubi lody" },
+     { x: 11, y: 77, do: "O3", opis: "owieczka" },  
     ],
 
     // Ćwiczeń można dopisywać dowolnie dużo.
@@ -75,6 +76,47 @@ O2: {
       // { nazwa: "Znajdź lotkę", do: "L1" },
     ]
   },
+
+   O3: {
+    nazwa: "owieczka",
+    obraz: "o3.png",
+    opis: "owieczka",
+    tekst: `Od rana owieczka po łące biegała,
+wśród maków i mleczy stokrotek szukała.
+Dwie rosły pod płotem, trzy obok maślaków
+i jedna przy starym wiatraku.
+
+A po co owieczka szukała stokrotek?
+Bo w gości do kózki pójść miała ochotę!
+Bez kwiatków też mogła to zrobić, rzecz jasna,
+lecz chciała z bukietem i basta.
+
+Już miała owieczka stokrotki pozrywać,
+gdy nagle poczuła, że chce je podziwiać!
+- Nie mogę was zerwać, kwiatuszki malutkie! –
+szepnęła owieczka ze smutkiem.
+
+Co teraz mam zrobić? Z czym pójść do sąsiadki?
+Wziąć ciasto drożdżowe czy dwie czekoladki?
+A może dżem z malin? Sok? Miód? Barszczu wazę?
+- Już wiem, namaluję obrazek!
+
+A co na obrazku powstało? 
+Co kózce zaniesie owieczka?
+Ja nie wiem, to twoja bajeczka.`,
+    czytanka: "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/O_czytanka_owieczka.mp3", 
+    piosenka: "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/O_piosenka_owieczka.mp3", 
+
+    // Motylki położone na ilustracji w procentach od lewej i góry.
+    motylki: [
+     //{ x: 80, y: 30, do: "O1", opis: "zero" },
+    ],
+
+    // Ćwiczeń można dopisywać dowolnie dużo.
+    cwiczenia: [
+      // { nazwa: "Znajdź lotkę", do: "L1" },
+    ]
+  }, 
     
 T: {
     nazwa: "T t",
@@ -392,6 +434,7 @@ O! Ta lama ma kakao!`,
     // Motylki położone na ilustracji w procentach od lewej i góry.
     motylki: [
       { x: 80, y: 30, do: "L1", opis: "latawce" },
+      { x: 20, y: 60, do: "L1", opis: "las" },
     ],
 
     // Ćwiczeń można dopisywać dowolnie dużo.
@@ -429,6 +472,42 @@ Wiatr harfista,
 wielki talent!`,
     czytanka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/latawce_BOOK.mp3", 
     piosenka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/LatawcePIOS2.mp3", 
+
+    // Motylki położone na ilustracji w procentach od lewej i góry.
+    motylki: [
+      //{ x: 80, y: 30, do: "L1", opis: "latawce" },
+    ],
+
+    // Ćwiczeń można dopisywać dowolnie dużo.
+    cwiczenia: [
+      // { nazwa: "Znajdź lotkę", do: "L1" },
+    ]
+  },
+
+
+
+L2: {
+    nazwa: "las",
+    obraz: "l2.png",
+    opis: "las",
+    tekst: `Idzie sobie mały jeżyk
+i rozgląda się ciekawie:
+Słonko świeci, drzewa szumią…
+O, coś piszczy w leśnej trawie!
+
+ 
+Biegnie lisek, kitka ruda,
+nad nim lecą dwa żurawie.
+Słonko świeci, drzewa szumią,
+czy coś piszczy w leśnej trawie?
+
+ 
+Sowa z dziupli dziób wychyla,
+czarny bociek drepcze w stawie.
+Słonko świeci, drzewa szumią,
+a co piszczy w leśnej trawie?`,
+    czytanka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/L_czytanka_las.mp3", 
+    piosenka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/L_piosenka_las.mp3", 
 
     // Motylki położone na ilustracji w procentach od lewej i góry.
     motylki: [
