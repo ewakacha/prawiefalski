@@ -434,7 +434,7 @@ O! Ta lama ma kakao!`,
     // Motylki położone na ilustracji w procentach od lewej i góry.
     motylki: [
       { x: 80, y: 30, do: "L1", opis: "latawce" },
-      { x: 20, y: 60, do: "L1", opis: "las" },
+      { x: 20, y: 60, do: "L2", opis: "las" },
     ],
 
     // Ćwiczeń można dopisywać dowolnie dużo.
