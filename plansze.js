@@ -1,5 +1,5 @@
 // Tutaj mieszkają dane wszystkich literek i ich podplansz.
-const kolejnosc = ["O","T","A","M","K","L","I","E","D","Y","N","B","U"];
+const kolejnosc = ["O","T","A","M","K","L","I","E","D","Y","N","B","U", "C"];
 
 const plansze = {
 
@@ -777,7 +777,8 @@ U: {
     nazwa: "U u",
     obraz: "u.png",
     opis: "dudy",
-    tekst: `Ta budka to klub dudka i mamutka.
+    tekst: `Ta budka to klub 
+    dudka i mamutka.
 O! To nuty menueta?
 
 Dudy dudka:
