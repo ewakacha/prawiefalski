@@ -772,14 +772,23 @@ Kto ma kody do komody?`,
 
 
 
-    /*
-B: {
-    nazwa: "B b",
-    obraz: "b.png",
-    opis: "xxxxx",
-    tekst: `Tekst w przygotowaniu.`,
-    czytanka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/X_startowa_BOOK.mp3", 
-    piosenka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/X_startowa_PIOS.mp3", 
+    
+U: {
+    nazwa: "U u",
+    obraz: "u.png",
+    opis: "dudy",
+    tekst: `Ta budka to klub dudka i mamutka.
+O! To nuty menueta?
+
+Dudy dudka:
+– Du, du, du!
+Ale debiut!
+
+Tuba mamutka:
+– Tu, tu, tu!
+Ale udany duet!`,
+    czytanka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/U_startowa_BOOK.mp3", 
+    piosenka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/U_startowa_PIOS.mp3", 
 
     // Motylki położone na ilustracji w procentach od lewej 
     motylki: [
@@ -791,7 +800,6 @@ B: {
       // { nazwa: "Znajdź lotkę", do: "L1" },
     ]
   },
-*/
 
     /*
 B: {
