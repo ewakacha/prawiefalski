@@ -27,6 +27,7 @@ O: {
      { x: 80, y: 31, do: "O1", opis: "zero" },
      { x: 55, y: 58, do: "O2", opis: "osa lubi lody" },
      { x: 11, y: 77, do: "O3", opis: "owieczka" },  
+     { x: 35, y: 41, do: "O4", opis: "falski_O" },
     ],
 
     // Ćwiczeń można dopisywać dowolnie dużo.
@@ -117,6 +118,30 @@ Ja nie wiem, to twoja bajeczka.`,
       // { nazwa: "Znajdź lotkę", do: "L1" },
     ]
   }, 
+
+O4: {
+    nazwa: "O o",
+    rodzic: "O",
+    uklad: "falski",
+    obraz: "O_osa_akwarela.webp",
+    opis: "osa na łące",
+    zdania: [
+      { tekst: "Tu lata osa.", dzwiek: "tuLataOsa.mp3" },
+      { tekst: "Ta osa lata i lata.", dzwiek: "taOsaLataiLata.mp3" },
+    ],
+    wyrazy: [
+      { tekst: "osa", dzwiek: "osa.mp3" },
+      { tekst: "ta", dzwiek: "ta.mp3" },
+      { tekst: "tu", dzwiek: "tu.mp3" },
+      { lata: "tu", dzwiek: "lata.mp3" },
+    ],
+    obrazki: [
+      { nazwa: "okno", obraz: "okno.webp", dzwiek: "okno.mp3" },
+      { nazwa: "osty", obraz: "osty.webp", dzwiek: "osty.mp3" },
+      { nazwa: "owoce", obraz: "owoce.webp", dzwiek: "owoce.mp3" },
+      { nazwa: "orzel", obraz: "orzel.webp", dzwiek: "orzel.mp3" },
+    ],
+  },
     
 T: {
     nazwa: "T t",
