@@ -297,6 +297,7 @@ Tam mata.`,
     // Motylki położone na ilustracji w procentach od lewej i góry.
     motylki: [
      { x: 80, y: 30, do: "M1", opis: "motyle" },
+     { x: 30, y: 73, do: "M2", opis: "Melka i mama" },
     ],
 
     // Ćwiczeń można dopisywać dowolnie dużo.
@@ -305,6 +306,30 @@ Tam mata.`,
     ]
   },
     
+
+  // Wzór falskostrony: wszystkie pliki pochodzą z repozytorium elementarzyk.
+  M2: {
+    nazwa: "M m",
+    rodzic: "M",
+    uklad: "falski",
+    obraz: "M_Melka_mama.webp",
+    opis: "Melka maluje budkę dla ptaków razem z mamą.",
+    zdania: [
+      { tekst: "To Melka i mama.", dzwiek: "toMelkaiMama.mp3" },
+      { tekst: "Melka maluje.", dzwiek: "melkaMaluje.mp3" },
+    ],
+    wyrazy: [
+      { tekst: "Melka", dzwiek: "melka.mp3" },
+      { tekst: "mama", dzwiek: "mama.mp3" },
+      { tekst: "maluje", dzwiek: "maluje.mp3" },
+    ],
+    obrazki: [
+      { nazwa: "maki", obraz: "maki.webp", dzwiek: "maki.mp3" },
+      { nazwa: "małpka", obraz: "malpka.webp", dzwiek: "malpka.mp3" },
+      { nazwa: "maliny", obraz: "maliny.webp", dzwiek: "maliny.mp3" },
+      { nazwa: "mleko", obraz: "mleko.webp", dzwiek: "mleko.mp3" },
+    ],
+  },
 
 K: {
     nazwa: "K k",

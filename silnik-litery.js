@@ -135,6 +135,100 @@ function pokazCzytanke(miejsce, tekst) {
   }
 }
 
+// Falskostrona to osobny układ, używany tylko przez plansze z uklad: "falski".
+function pokazFalskostronke(dane) {
+  const baza = "https://raw.githubusercontent.com/ewakacha/elementarzyk/main/";
+  const zasob = plik => /^https?:\/\//i.test(plik) ? plik : baza + encodeURIComponent(plik);
+  const audio = $("audio");
+  let aktywny = null;
+  let proba = 0;
+  function zatrzymaj() {
+    proba++;
+    audio.pause();
+    audio.currentTime = 0;
+    aktywny?.classList.remove("odtwarzany");
+    aktywny = null;
+  }
+  audio.addEventListener("ended", zatrzymaj);
+  audio.addEventListener("error", zatrzymaj);
+
+  function dzwiekPoDotknieciu(guzik, plik) {
+    if (!plik) { guzik.disabled = true; return; }
+    guzik.addEventListener("click", async () => {
+      if (aktywny === guzik) { zatrzymaj(); return; }
+      zatrzymaj();
+      aktywny = guzik;
+      guzik.classList.add("odtwarzany");
+      audio.src = zasob(plik);
+      const numer = proba;
+      try { await audio.play(); }
+      catch { if (numer === proba) zatrzymaj(); }
+    });
+  }
+
+  function sekcja(klasa) {
+    const el = document.createElement("div");
+    el.className = klasa;
+    return el;
+  }
+
+  function linijka() {
+    const el = document.createElement("img");
+    el.className = "falski-linijka";
+    el.src = zasob("linijka.webp");
+    el.alt = "";
+    return el;
+  }
+
+  const kartka = document.createElement("section");
+  kartka.className = "falski-kartka";
+
+  const obraz = document.createElement("img");
+  obraz.className = "falski-ilustracja";
+  obraz.src = zasob(dane.obraz);
+  obraz.alt = dane.opis || "";
+  kartka.append(obraz);
+
+  for (const [klasa, lista] of [
+    ["falski-zdania", dane.zdania],
+    ["falski-wyrazy", dane.wyrazy],
+  ]) {
+    if (!lista?.length) continue;
+    if (klasa === "falski-wyrazy") kartka.append(linijka());
+    const pole = sekcja(klasa);
+    for (const wpis of lista) {
+      const guzik = document.createElement("button");
+      guzik.type = "button";
+      guzik.className = "falski-klik";
+      guzik.textContent = wpis.tekst;
+      dzwiekPoDotknieciu(guzik, wpis.dzwiek);
+      pole.append(guzik);
+    }
+    kartka.append(pole);
+  }
+
+  if (dane.obrazki?.length) {
+    kartka.append(linijka());
+    const pole = sekcja("falski-obrazki");
+    for (const wpis of dane.obrazki) {
+      const guzik = document.createElement("button");
+      guzik.type = "button";
+      guzik.className = "falski-klik";
+      guzik.setAttribute("aria-label", wpis.nazwa);
+      const img = document.createElement("img");
+      img.src = zasob(wpis.obraz);
+      img.alt = "";
+      guzik.append(img);
+      dzwiekPoDotknieciu(guzik, wpis.dzwiek);
+      pole.append(guzik);
+    }
+    kartka.append(pole);
+  }
+
+  document.body.classList.add("widok-falski");
+  $("tresc").replaceChildren(kartka);
+}
+
 function uruchom() {
   // Podplansza A2, E3, SZ1 itp. wraca do własnej literki.
   const poz = kolejnosc.indexOf(id);
@@ -156,6 +250,10 @@ function uruchom() {
     return;
   }
   $("litera").textContent = dane.nazwa;
+  if (dane.uklad === "falski") {
+    pokazFalskostronke(dane);
+    return;
+  }
   $("ilustracja").src = dane.obraz;
   $("ilustracja").alt = dane.opis;
   // Opcjonalny układ do czytanek złożonych głównie z obrazków.
