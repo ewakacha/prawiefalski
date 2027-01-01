@@ -254,7 +254,7 @@ A to?
     // Motylki położone na ilustracji w procentach od lewej i góry.
     motylki: [
        { x: 80, y: 30, do: "A1", opis: "alejka" },
-       { x: 30, y: 50, do: "A2", opis: "falski_A" },
+       { x: 30, y: 70, do: "A2", opis: "falski_A" },
     ],
 
     // Ćwiczeń można dopisywać dowolnie dużo.
