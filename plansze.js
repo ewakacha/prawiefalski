@@ -1,5 +1,5 @@
 // Tutaj mieszkają dane wszystkich literek i ich podplansz.
-const kolejnosc = ["O","T","A","M","K","L","I","E","D","Y","N","B","U", "C"];
+const kolejnosc = ["O","T","A","M","K","L","I","E","D","Y","N","B","U","C"];
 
 const plansze = {
 
@@ -157,7 +157,7 @@ To [skarbonka], to [monety].`,
     // Motylki położone na ilustracji w procentach od lewej i góry.
     motylki: [
      { x: 80, y: 30, do: "T1", opis: "tulipany" },
-     { x: 30, y: 550, do: "T1", opis: "falski_T" },
+     { x: 30, y: 550, do: "T2", opis: "falski_T" },
     ],
 
     // Ćwiczeń można dopisywać dowolnie dużo.
@@ -306,7 +306,30 @@ Z tortów sypią się talary.
     ]
   },
     
+O2: {
+    nazwa: "A a",
+    rodzic: "A",
+    uklad: "falski",
+    obraz: "A_Adam_Atosek.webp",
+    opis: "osa na łące",
+    zdania: [
+      { tekst: "To Atosek.", dzwiek: "toAtosek.mp3" },
+      { tekst: "Atosek to piesek Adama.", dzwiek: "atosekToPiesek.mp3" },
+    ],
+    wyrazy: [
+      { tekst: "Adam", dzwiek: "adam.mp3" },
+      { tekst: "piesek", dzwiek: "piesek.mp3" },
+      { tekst: "Atosek", dzwiek: "atosek.mp3" },
+    ],
+    obrazki: [
+      { nazwa: "akordeon", obraz: "akordeon.webp", dzwiek: "akordeon.mp3" },
+      { nazwa: "ananas", obraz: "ananas.webp", dzwiek: "ananas.mp3" },
+      { nazwa: "agrafka", obraz: "agrafka.webp", dzwiek: "agrafka.mp3" },
+      { nazwa: "akwarium", obraz: "akwarium.webp", dzwiek: "akwarium.mp3" },
+    ],
+  },
 
+    
 M1: {
     nazwa: "motyle",
     obraz: "m1.png",
