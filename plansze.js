@@ -381,6 +381,10 @@ K: {
       { nazwa: "kamyki", obraz: "kamyki.webp", dzwiek: "kamyki.mp3" },
       { nazwa: "klosy", obraz: "klosy.webp", dzwiek: "klosy.mp3" },
       { nazwa: "kaktus", obraz: "kaktus.webp", dzwiek: "kaktus.mp3" },
+      { nazwa: "korale", obraz: "korale.webp", dzwiek: "korale.mp3" },
+      { nazwa: "kleks", obraz: "kleks.webp", dzwiek: "kleks.mp3" },
+      { nazwa: "kufer", obraz: "kufer.webp", dzwiek: "kufer.mp3" },
+      { nazwa: "kukielka", obraz: "kukielka.webp", dzwiek: "kukielka.mp3" },
     ],
   },
     
