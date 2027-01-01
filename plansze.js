@@ -351,7 +351,7 @@ K: {
              { x: 40, y: 50, do: "K1", opis: "kula" },
              { x: 12, y: 32, do: "K2", opis: "koty" },
              { x: 9, y: 68, do: "K3", opis: "mak" },
-             { x: 21, y: 38, do: "K4", opis: "mak" },
+             { x: 61, y: 38, do: "K4", opis: "falski_K" },
         
     ],
 
