@@ -369,7 +369,7 @@ K: {
     opis: "dzieci z kotkami.",
     zdania: [
       { tekst: "To Kama i Tomek.", dzwiek: "toKamaiTomek.mp3" },
-      { tekst: "A to kotek i kotka.", dzwiek: "aToKotekiKotka.mp3" },
+      { tekst: "A to kotka i kotek.", dzwiek: "aToKotkaiKotek.mp3" },
     ],
     wyrazy: [
       { tekst: "Kama", dzwiek: "kama.mp3" },
