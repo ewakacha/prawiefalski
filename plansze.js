@@ -130,10 +130,10 @@ O4: {
       { tekst: "Ta osa lata i lata.", dzwiek: "taOsaLataiLata.mp3" },
     ],
     wyrazy: [
-      { tekst: "osa", dzwiek: "osa.mp3" },
+      { tekst: "osa", dzwiek: "osa1.mp3" },
       { tekst: "ta", dzwiek: "ta.mp3" },
       { tekst: "tu", dzwiek: "tu.mp3" },
-      { lata: "tu", dzwiek: "lata.mp3" },
+      { lata: "lata", dzwiek: "lata.mp3" },
     ],
     obrazki: [
       { nazwa: "okno", obraz: "okno.webp", dzwiek: "okno.mp3" },
