@@ -133,7 +133,7 @@ O4: {
       { tekst: "osa", dzwiek: "osa1.mp3" },
       { tekst: "ta", dzwiek: "ta.mp3" },
       { tekst: "tu", dzwiek: "tu.mp3" },
-      { lata: "lata", dzwiek: "lata.mp3" },
+      { tekst: "lata", dzwiek: "lata.mp3" },
     ],
     obrazki: [
       { nazwa: "okno", obraz: "okno.webp", dzwiek: "okno.mp3" },
@@ -157,7 +157,7 @@ To [skarbonka], to [monety].`,
     // Motylki położone na ilustracji w procentach od lewej i góry.
     motylki: [
      { x: 80, y: 30, do: "T1", opis: "tulipany" },
-     { x: 30, y: 550, do: "T2", opis: "falski_T" },
+     { x: 30, y: 55, do: "T2", opis: "falski_T" },
     ],
 
     // Ćwiczeń można dopisywać dowolnie dużo.
@@ -221,10 +221,9 @@ maj radosny.`,
       { tekst: "A to tata Tomka.", dzwiek: "aToTataTomka.mp3" },
     ],
     wyrazy: [
-      { tekst: "osa", dzwiek: "osa.mp3" },
-      { tekst: "ta", dzwiek: "ta.mp3" },
-      { tekst: "tu", dzwiek: "tu.mp3" },
-      { lata: "tu", dzwiek: "lata.mp3" },
+      { tekst: "tata", dzwiek: "tata.mp3" },
+      { tekst: "Tomek", dzwiek: "tomek.mp3" },
+      { tekst: "to", dzwiek: "to.mp3" },
     ],
     obrazki: [
       { nazwa: "tygrys", obraz: "tygrys.webp", dzwiek: "tygrys.mp3" },
@@ -306,7 +305,7 @@ Z tortów sypią się talary.
     ]
   },
     
-O2: {
+A2: {
     nazwa: "A a",
     rodzic: "A",
     uklad: "falski",
