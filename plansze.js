@@ -454,11 +454,18 @@ No właśnie!`,
 
     K3: {
     nazwa: "maki",
-    obraz: "k3.png",
+    obraz: "k3.webp",
     opis: "maki",
-    tekst: ``,
-    czytanka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/xxx", 
-    piosenka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/xxx", 
+    tekst: `To Kama.
+    Kama ma mak.
+    - O tak! 
+    Mam mak!
+    
+    A to mak Tomka.
+    - Tak, tak!
+    Mam mak!`,
+    czytanka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/kamaiMak.mp3", 
+    piosenka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/maki_CZYT.mp3", 
 
     // Motylki położone na ilustracji w procentach od lewej i góry.
     motylki: [
