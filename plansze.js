@@ -123,7 +123,7 @@ O4: {
     nazwa: "O o",
     rodzic: "O",
     uklad: "falski",
-    obraz: "O_osa_akwarela.webp",
+    obraz: "O_osa_kwadrat.webp",
     opis: "osa na łące",
     zdania: [
       { tekst: "Tu lata osa.", dzwiek: "tuLataOsa.mp3" },
@@ -157,6 +157,7 @@ To [skarbonka], to [monety].`,
     // Motylki położone na ilustracji w procentach od lewej i góry.
     motylki: [
      { x: 80, y: 30, do: "T1", opis: "tulipany" },
+     { x: 30, y: 550, do: "T1", opis: "falski_T" },
     ],
 
     // Ćwiczeń można dopisywać dowolnie dużo.
@@ -164,6 +165,9 @@ To [skarbonka], to [monety].`,
       // { nazwa: "Znajdź lotkę", do: "L1" },
     ]
   },
+
+
+    
 
 T1: {
     nazwa: "tulipany",
@@ -206,7 +210,29 @@ maj radosny.`,
     ]
   },
 
-    
+ T2: {
+    nazwa: "T t",
+    rodzic: "T",
+    uklad: "falski",
+    obraz: "T_Tomek_tata_winieta.webp",
+    opis: "Tomek i tata",
+    zdania: [
+      { tekst: "To Tomek.", dzwiek: "toTomek.mp3" },
+      { tekst: "A to tata Tomka.", dzwiek: "aToTataTomka.mp3" },
+    ],
+    wyrazy: [
+      { tekst: "osa", dzwiek: "osa.mp3" },
+      { tekst: "ta", dzwiek: "ta.mp3" },
+      { tekst: "tu", dzwiek: "tu.mp3" },
+      { lata: "tu", dzwiek: "lata.mp3" },
+    ],
+    obrazki: [
+      { nazwa: "tygrys", obraz: "tygrys.webp", dzwiek: "tygrys.mp3" },
+      { nazwa: "trabka", obraz: "trabka.webp", dzwiek: "trabka.mp3" },
+      { nazwa: "tulipany", obraz: "tulipany.webp", dzwiek: "tulipany.mp3" },
+      { nazwa: "tort", obraz: "tort.webp", dzwiek: "tort.mp3" },
+    ],
+  },   
 
 A: {
     nazwa: "A a",
