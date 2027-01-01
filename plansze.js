@@ -254,6 +254,7 @@ A to?
     // Motylki położone na ilustracji w procentach od lewej i góry.
     motylki: [
        { x: 80, y: 30, do: "A1", opis: "alejka" },
+       { x: 30, y: 50, do: "A2", opis: "falski_A" },
     ],
 
     // Ćwiczeń można dopisywać dowolnie dużo.
@@ -328,6 +329,29 @@ A2: {
     ],
   },
 
+M: {
+    nazwa: "M m",
+    obraz: "m.png",
+    opis: "mama, tata, tama, mata",
+    tekst: `To mama.
+To tata.
+Tam tama.
+Tam mata.`,
+    czytanka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/toMamaToTataCZYTANE.mp3", 
+    piosenka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/toMamaToTataPiosenka.mp3", 
+
+    // Motylki położone na ilustracji w procentach od lewej i góry.
+    motylki: [
+     { x: 80, y: 30, do: "M1", opis: "motyle" },
+     { x: 30, y: 73, do: "M2", opis: "Melka i mama" },
+    ],
+
+    // Ćwiczeń można dopisywać dowolnie dużo.
+    cwiczenia: [
+      // { nazwa: "Znajdź lotkę", do: "L1" },
+    ]
+  },
+    
     
 M1: {
     nazwa: "motyle",
@@ -355,31 +379,7 @@ i tak z wody go wyłowi!`,
       // { nazwa: "Znajdź lotkę", do: "L1" },
     ]
   },
-
-M: {
-    nazwa: "M m",
-    obraz: "m.png",
-    opis: "mama, tata, tama, mata",
-    tekst: `To mama.
-To tata.
-Tam tama.
-Tam mata.`,
-    czytanka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/toMamaToTataCZYTANE.mp3", 
-    piosenka: "https://github.com/ewakacha/elementarzyk/raw/refs/heads/main/toMamaToTataPiosenka.mp3", 
-
-    // Motylki położone na ilustracji w procentach od lewej i góry.
-    motylki: [
-     { x: 80, y: 30, do: "M1", opis: "motyle" },
-     { x: 30, y: 73, do: "M2", opis: "Melka i mama" },
-    ],
-
-    // Ćwiczeń można dopisywać dowolnie dużo.
-    cwiczenia: [
-      // { nazwa: "Znajdź lotkę", do: "L1" },
-    ]
-  },
     
-
   // Wzór falskostrony: wszystkie pliki pochodzą z repozytorium elementarzyk.
   M2: {
     nazwa: "M m",
