@@ -351,6 +351,7 @@ K: {
              { x: 40, y: 50, do: "K1", opis: "kula" },
              { x: 12, y: 32, do: "K2", opis: "koty" },
              { x: 9, y: 68, do: "K3", opis: "mak" },
+             { x: 21, y: 38, do: "K4", opis: "mak" },
         
     ],
 
@@ -359,6 +360,30 @@ K: {
       // { nazwa: "Znajdź lotkę", do: "L1" },
     ]
   },
+
+ K4: {
+    nazwa: "K k",
+    rodzic: "K",
+    uklad: "falski",
+    obraz: "K_Kama_Tomek.webp",
+    opis: "dzieci z kotkami.",
+    zdania: [
+      { tekst: "To Kama i Tomek.", dzwiek: "toKamaiTomek.mp3" },
+      { tekst: "A to kotek i kotka.", dzwiek: "aToKotekiKotka.mp3" },
+    ],
+    wyrazy: [
+      { tekst: "Kama", dzwiek: "kama.mp3" },
+      { tekst: "kotek", dzwiek: "kotek.mp3" },
+      { tekst: "kotka", dzwiek: "kotka.mp3" },
+    ],
+    obrazki: [
+      { nazwa: "kangurek", obraz: "kangurek.webp", dzwiek: "kangurek.mp3" },
+      { nazwa: "kamyki", obraz: "kamyki.webp", dzwiek: "kamyki.mp3" },
+      { nazwa: "klosy", obraz: "klosy.webp", dzwiek: "klosy.mp3" },
+      { nazwa: "kaktus", obraz: "kaktus.webp", dzwiek: "kaktus.mp3" },
+    ],
+  },
+    
 
     K1: {
     nazwa: "kula",
