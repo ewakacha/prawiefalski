@@ -22,7 +22,14 @@ function panele() {
   ];
   function ustaw(panel, pokaz) {
     panel.zawartosc.hidden = !pokaz;
-    panel.guzik.textContent = pokaz ? panel.otwarty : panel.zamkniety;
+    const nazwa = pokaz ? panel.otwarty : panel.zamkniety;
+    if (panel.guzik.id === "pokaz-tekst") {
+      panel.guzik.textContent = pokaz ? "×" : "📖";
+      panel.guzik.title = nazwa;
+      panel.guzik.setAttribute("aria-label", nazwa);
+    } else {
+      panel.guzik.textContent = nazwa;
+    }
     panel.guzik.setAttribute("aria-expanded", String(pokaz));
   }
   for (const panel of opcje) {
@@ -264,14 +271,31 @@ function uruchom() {
 
   panele();
 
+  // Falskostronka jest odnajdywana po układzie i rodzicu, niezależnie od iskierek.
+  const rodzic = dane.rodzic || id.replace(/\d+$/, "");
+  const falskostronka = Object.keys(plansze).find(nazwa =>
+    plansze[nazwa].uklad === "falski" && plansze[nazwa].rodzic === rodzic
+  );
+  if (falskostronka) {
+    const skrot = $("skrot-falski");
+    skrot.href = adres(falskostronka);
+    skrot.hidden = false;
+  }
+
   // Jeden odtwarzacz. Ponowne dotknięcie zatrzymuje nagranie.
   const audio = $("audio");
   let aktywny = null;
   let napis = "";
+  let etykieta = "";
   function zatrzymaj() {
     audio.pause();
     audio.currentTime = 0;
-    if (aktywny) aktywny.textContent = napis;
+    if (aktywny) {
+      aktywny.textContent = napis;
+      aktywny.title = etykieta;
+      aktywny.setAttribute("aria-label", etykieta);
+      aktywny.classList.remove("odtwarzany");
+    }
     aktywny = null;
   }
   function podepnijDzwiek(guzik, src) {
@@ -282,8 +306,12 @@ function uruchom() {
       zatrzymaj();
       aktywny = guzik;
       napis = guzik.textContent;
+      etykieta = guzik.getAttribute("aria-label");
       audio.src = src;
-      guzik.textContent = "■ Stop";
+      guzik.textContent = "■";
+      guzik.title = "Zatrzymaj nagranie";
+      guzik.setAttribute("aria-label", "Zatrzymaj nagranie");
+      guzik.classList.add("odtwarzany");
       try { await audio.play(); }
       catch { zatrzymaj(); }
     };
