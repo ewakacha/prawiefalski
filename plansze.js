@@ -27,7 +27,7 @@ O: {
      { x: 80, y: 31, do: "O1", opis: "zero" },
      { x: 55, y: 58, do: "O2", opis: "osa lubi lody" },
      { x: 11, y: 77, do: "O3", opis: "owieczka" },  
-     { x: 35, y: 41, do: "O4", opis: "falski_O" },
+   
     ],
 
     // Ćwiczeń można dopisywać dowolnie dużo.
@@ -157,7 +157,6 @@ To [skarbonka], to [monety].`,
     // Motylki położone na ilustracji w procentach od lewej i góry.
     motylki: [
      { x: 80, y: 30, do: "T1", opis: "tulipany" },
-     { x: 30, y: 55, do: "T2", opis: "falski_T" },
     ],
 
     // Ćwiczeń można dopisywać dowolnie dużo.
@@ -254,7 +253,6 @@ A to?
     // Motylki położone na ilustracji w procentach od lewej i góry.
     motylki: [
        { x: 80, y: 30, do: "A1", opis: "alejka" },
-       { x: 30, y: 70, do: "A2", opis: "falski_A" },
     ],
 
     // Ćwiczeń można dopisywać dowolnie dużo.
@@ -424,7 +422,6 @@ K: {
              { x: 40, y: 50, do: "K1", opis: "kula" },
              { x: 12, y: 32, do: "K2", opis: "koty" },
              { x: 9, y: 68, do: "K3", opis: "mak" },
-             { x: 61, y: 38, do: "K4", opis: "falski_K" },
         
     ],
 
