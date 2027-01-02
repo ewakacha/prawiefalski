@@ -713,7 +713,7 @@ jaką jadłbyś konfiturę?`,
     ],
     obrazki: [
 { nazwa: "lis", obraz: "lis.webp", dzwiek: "lis.mp3" },
-{ nazwa: "listki", obraz: "listki.webp", dzwiek: "ananas.mp3" },
+{ nazwa: "listki", obraz: "listki.webp", dzwiek: "listki.mp3" },
 { nazwa: "lizak", obraz: "lizak.webp", dzwiek: "lizak.mp3" },
 { nazwa: "lody", obraz: "lody.webp", dzwiek: "lody.mp3" },
 { nazwa: "las", obraz: "las.webp", dzwiek: "las.mp3" },
