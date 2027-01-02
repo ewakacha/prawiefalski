@@ -694,7 +694,28 @@ jaką jadłbyś konfiturę?`,
     ]
   },
 
-    
+  L4: {
+    nazwa: "L l",
+    rodzic: "L",
+    uklad: "falski",
+    obraz: "xxx.webp",
+    opis: "xxxxxxxx",
+    zdania: [
+      { tekst: "To Atosek.", dzwiek: "toAtosek.mp3" },
+      { tekst: "Atosek to piesek Adama.", dzwiek: "atosekToPiesek.mp3" },
+    ],
+    wyrazy: [
+      { tekst: "Adam", dzwiek: "adam.mp3" },
+      { tekst: "piesek", dzwiek: "piesek.mp3" },
+      { tekst: "Atosek", dzwiek: "atosek.mp3" },
+    ],
+    obrazki: [
+      { nazwa: "akordeon", obraz: "akordeon.webp", dzwiek: "akordeon.mp3" },
+      { nazwa: "ananas", obraz: "ananas.webp", dzwiek: "ananas.mp3" },
+      { nazwa: "agrafka", obraz: "agrafka.webp", dzwiek: "agrafka.mp3" },
+      { nazwa: "akwarium", obraz: "akwarium.webp", dzwiek: "akwarium.mp3" },
+    ],
+  },  
     
 E: {
     nazwa: "E e",
