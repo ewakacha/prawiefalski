@@ -699,7 +699,7 @@ jaką jadłbyś konfiturę?`,
     nazwa: "L l",
     rodzic: "L",
     uklad: "falski",
-    obraz: "xxx.webp",
+    obraz: "L_Kama_lalki.webp",
     opis: "lalki Kamy",
     zdania: [
       { tekst: "To lalki Kamy.", dzwiek: "toLalkiKamy.mp3" },
