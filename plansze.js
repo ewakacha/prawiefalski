@@ -656,7 +656,7 @@ a co piszczy w leśnej trawie?`,
 
 L3: {
     nazwa: "lemury",
-    obraz: "l3.png",
+    obraz: "l3-nowe.webp",
     opis: "lemury",
     tekst: `Niektóre lemury
 lubią konfitury.
