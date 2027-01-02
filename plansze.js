@@ -567,10 +567,10 @@ O! Ta lama ma kakao!`,
 
     // Motylki położone na ilustracji w procentach od lewej i góry.
     motylki: [
-      { x: 80, y: 60, do: "L1", opis: "latawce" },
-      { x: 40, y: 50, do: "L2", opis: "las" },
-      { x: 20, y: 70, do: "L3", opis: "lemury" },
-      { x: 50, y: 78, do: "L3", opis: "lemury" },
+      { x: 80, y: 20, do: "L1", opis: "latawce" },
+      { x: 40, y: 30, do: "L2", opis: "las" },
+      { x: 20, y: 15, do: "L3", opis: "lemury" },
+
     ],
 
     // Ćwiczeń można dopisywać dowolnie dużo.
@@ -703,7 +703,7 @@ jaką jadłbyś konfiturę?`,
     opis: "lalki Kamy",
     zdania: [
       { tekst: "To lalki Kamy.", dzwiek: "toLalkiKamy.mp3" },
-      { tekst: "Ta ma kok, \na ta ma loki.", dzwiek: "taMaKok.mp3" },
+      { tekst: "Ta ma kok, a ta ma loki.", dzwiek: "taMaKok.mp3" },
         
     ],
     wyrazy: [
