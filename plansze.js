@@ -703,8 +703,8 @@ jaką jadłbyś konfiturę?`,
     opis: "lalki Kamy",
     zdania: [
       { tekst: "To lalki Kamy.", dzwiek: "toLalkiKamy.mp3" },
-      { tekst: "Ta ma kok,", dzwiek: "taMaKok.mp3" },
-      { tekst: "a ta ma loki.", dzwiek: "aTaMaLoki.mp3" },  
+      { tekst: "Ta ma kok, \na ta ma loki.", dzwiek: "taMaKok.mp3" },
+        
     ],
     wyrazy: [
       { tekst: "kok", dzwiek: "kok.mp3" },
